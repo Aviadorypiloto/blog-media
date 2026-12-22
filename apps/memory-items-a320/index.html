@@ -221,6 +221,10 @@ main{min-height:70vh}
 .grades button small{display:block;font-weight:500;color:var(--mu);font-size:12.5px}
 .grades .g0{border-color:var(--red)}.grades .g3{border-color:var(--gr)}
 .ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+#recArea .ctrl,#recArea .grades,#ordArea .ctrl{position:sticky;bottom:0;z-index:4;background:var(--bg);margin-top:14px;padding:10px 0 calc(10px + env(safe-area-inset-bottom));border-top:1px solid var(--ln);box-shadow:0 -10px 16px -12px rgba(0,0,0,.6)}
+#recArea .ln{scroll-margin:70px 0 110px}
+#recArea .ctrl .btn,#ordArea .ctrl .btn{flex:1 1 0;justify-content:center;text-align:center}
+@media(max-width:600px){#recArea .k,#ordArea .k{display:none}}
 .pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-top:14px}
 .pick button{display:flex;align-items:center;gap:10px;text-align:left;min-height:52px;padding:10px 14px;border:1px solid var(--ln);border-radius:2px;background:var(--sf);font-weight:600}
 .pick button:hover{border-color:var(--acc)}
