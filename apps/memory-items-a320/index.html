@@ -1,0 +1,1058 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Memory items A320</title>
+<meta name="description" content="Estudia gratis los memory items del Airbus A320 con repetición espaciada, ejercicios y simulacros. Una herramienta de Aviador y Piloto, hecha por un primer oficial de A320.">
+<meta property="og:title" content="Memory items A320 · Aviador y Piloto">
+<meta property="og:description" content="Los memory items del A320, sus callouts y ejercicios para no dudar en el simulador. Gratis y sin registro.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.aviadorypiloto.com/p/memory-items-a320.html">
+<meta name="claude:search" content="Aplicación web del blog Aviador y Piloto para estudiar los memory items del Airbus A320: los diez procedimientos de memoria con sus callouts, en paneles oscuros de estilo ECAM, sobre fondo gris carbón con acentos dorados y títulos en serif. Incluye repetición espaciada, recuerdo activo línea a línea, ejercicios de ordenar pasos, huecos, escenarios, callouts y un simulacro mixto con progreso guardado en el navegador.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=B612:wght@400;700&family=EB+Garamond:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root,:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark;--bg:#3a3a3a;--hd:#1e1e1e;--sf:#303030;--ln:#555;--ink:#fff;--mu:#c4c4c4;--acc:#bca772;--acc2:#e0b84f;--accink:#1f1f1f;--red:#ef6b6b;--amb:#f0a020;--cy:#3cc8e8;--gr:#6fcf97;--panel:#1b1b1b;--serif:'EB Garamond',Georgia,serif}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Montserrat,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.08;margin:0}
+button{font:inherit;color:inherit;cursor:pointer}
+a{color:var(--acc)}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 18px}
+.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--hd);border-bottom:1px solid #000}
+.hd{display:flex;align-items:center;gap:18px;min-height:60px}
+.brand{display:flex;flex-direction:column;gap:2px;color:var(--ink);text-decoration:none;flex:none;line-height:1}
+.brand small{font:600 10.5px/1 Montserrat,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acc)}
+.brand span{font:500 22px/1.05 var(--serif)}
+.brand svg{flex:none}
+nav{display:flex;gap:4px;overflow-x:auto;scrollbar-width:none;flex:1}
+nav::-webkit-scrollbar{display:none}
+nav a{flex:none;padding:12px 10px;color:#e6e6e6;text-decoration:none;font-weight:500;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase}
+nav a:hover{color:var(--acc)}
+nav a[aria-current=page]{color:var(--acc);box-shadow:inset 0 -2px 0 var(--acc)}
+@media(max-width:760px){.hd{flex-wrap:wrap;gap:0;padding-top:8px}.brand{width:100%}nav{flex:1 1 100%;margin:0 -18px;padding:4px 14px 6px}}
+</style>
+<header><div class="wrap hd">
+  <a class="brand" href="#inicio" aria-label="Memory items A320 de Aviador y Piloto, inicio">
+    <small>Aviador y Piloto</small><span>Memory items A320</span>
+  </a>
+  <nav id="nav" aria-label="Secciones">
+    <a href="#inicio">Inicio</a><a href="#estudiar">Estudiar</a><a href="#recitar">Recitar</a><a href="#ordenar">Ordenar</a><a href="#huecos">Huecos</a><a href="#escenarios">Escenarios</a><a href="#callouts">Callouts</a><a href="#simulacro">Simulacro</a><a href="#ajustes">Ajustes</a>
+  </nav>
+</div></header>
+
+<style>
+main{min-height:70vh}
+.view{display:none;padding-block:28px 56px}
+.view.on{display:block}
+.title{font:500 clamp(34px,5vw,50px)/1.05 var(--serif)}
+.lead{color:#e6e6e6;font:400 20px/1.45 var(--serif);max-width:60ch;margin:10px 0 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 18px;border-radius:2px;border:1px solid var(--acc);background:transparent;font:600 12.5px/1.2 Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;text-decoration:none;color:var(--acc)}
+.btn:hover{background:#bca7721a}
+.btn.p{background:var(--acc);border-color:var(--acc);color:var(--accink)}
+.btn.p:hover{background:var(--acc2);border-color:var(--acc2)}
+.btn.p:hover{filter:brightness(1.08)}
+.btn:disabled{opacity:.45;cursor:default}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.k{display:inline-block;font:600 11px/1 Montserrat,sans-serif;letter-spacing:0;text-transform:none;border:1px solid var(--ln);border-radius:5px;padding:3px 5px;color:var(--mu);margin-left:2px}
+.tag{display:inline-block;font-size:13px;font-weight:600;padding:2px 9px;border-radius:2px;background:var(--sf);color:var(--mu)}
+.tag.pr{background:#bca77226;color:var(--acc2)}
+.sec{margin-top:44px}
+.sec h2{font-size:clamp(26px,3vw,32px);margin-bottom:16px}
+.muted{color:var(--mu)}
+.small{font-size:14px}
+</style>
+<main>
+
+<!-- INICIO -->
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:32px;align-items:start}
+@media(max-width:900px){.hero{grid-template-columns:minmax(0,1fr)}}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:26px 0}
+.st{background:var(--sf);border-radius:2px;padding:14px 16px}
+.st b{display:block;font:500 40px/1.05 var(--serif);color:var(--acc2)}
+.st span{color:var(--mu);font-size:14px}
+.ecw{background:var(--panel);color:#e8eef3;border-radius:2px;padding:18px 18px 14px;box-shadow:0 18px 40px -24px #0008}
+.ecw h3{font:600 11.5px/1 Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);margin:0 0 12px;display:flex;justify-content:space-between}
+.sr{display:grid;grid-template-columns:minmax(0,1fr) 90px 64px;gap:10px;align-items:center;padding:9px 8px;border-radius:2px;text-decoration:none;color:inherit;font:400 14.5px/1.25 B612,sans-serif}
+.sr:hover{background:#ffffff0f}
+.sr .nm.w{color:#ff6b6f}.sr .nm.c{color:#ffb63c}
+.bar{height:7px;background:#ffffff1a;border-radius:2px;overflow:hidden}
+.bar i{display:block;height:100%;background:#35c97c;border-radius:2px}
+.sr .dw{font-size:12.5px;color:#93a3b3;text-align:right}
+.sr .dw.due{color:#3cc8e8}
+.modes{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px}
+.md{display:block;border:1px solid var(--ln);border-radius:2px;padding:18px;text-decoration:none;color:var(--ink);background:var(--sf)}
+.md:hover{border-color:var(--acc)}
+.md h3{font-size:25px;margin-bottom:6px}
+.md p{margin:0;color:var(--mu);font-size:15px}
+.md .why{display:block;margin-top:12px;font:600 11.5px/1.3 Montserrat,sans-serif;letter-spacing:.07em;text-transform:uppercase;color:var(--acc)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;border-top:1px solid var(--ln)}
+.steps div{padding:16px 16px 16px 0;border-bottom:1px solid var(--ln)}
+.steps b{display:block;font:500 22px/1.2 var(--serif);margin-bottom:4px}
+.steps span{color:var(--mu);font-size:15px}
+</style>
+<section class="view wrap" id="v-inicio">
+  <div class="hero">
+    <div>
+      <h1 class="title">Los 10 memory items, sin dudar</h1>
+      <p class="lead">Estudia los memory items del A320 y sus callouts con repetición espaciada, recuerdo activo y escenarios. Gratis, sin registro y pensada para el móvil.</p>
+      <div class="stats" id="stats"></div>
+      <div class="row">
+        <button class="btn p" id="goToday">Empezar el repaso de hoy</button>
+        <a class="btn" href="#simulacro">Hacer un simulacro</a>
+      </div>
+      <p class="small muted" id="todayNote" style="margin-top:12px"></p>
+    </div>
+    <div class="ecw" aria-label="Estado de cada memory item">
+      <h3><span>Memory items · dominio</span><span>Próximo repaso</span></h3>
+      <div id="statusList"></div>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Formas de practicar</h2>
+    <div class="modes">
+      <a class="md" href="#estudiar"><h3>Estudiar</h3><p>Lee cada procedimiento con las líneas de memoria recuadradas y una explicación de cada paso.</p><span class="why">Entender el porqué ayuda a recordarlo</span></a>
+      <a class="md" href="#recitar"><h3>Recitar</h3><p>Di el procedimiento en voz alta y destapa línea a línea. Marcas lo que fallaste y te puntúas.</p><span class="why">Recuerdo activo con repetición espaciada</span></a>
+      <a class="md" href="#ordenar"><h3>Ordenar</h3><p>Coloca los pasos de cada secuencia en su orden exacto.</p><span class="why">Fija la secuencia, no solo las palabras</span></a>
+      <a class="md" href="#huecos"><h3>Huecos</h3><p>Elige la acción correcta de cada línea del procedimiento.</p><span class="why">Precisión en cada acción</span></a>
+      <a class="md" href="#escenarios"><h3>Escenarios</h3><p>Lee una situación de vuelo y decide qué memory item aplica.</p><span class="why">Reconocer el disparador a tiempo</span></a>
+      <a class="md" href="#callouts"><h3>Callouts</h3><p>Callouts de memory items, llamadas de emergencia, RTO y ECAM.</p><span class="why">La comunicación también se memoriza</span></a>
+      <a class="md" href="#simulacro"><h3>Simulacro</h3><p>15 preguntas mezcladas de todos los tipos, con nota y repaso de errores.</p><span class="why">Mezclar temas prepara para lo inesperado</span></a>
+    </div>
+  </div>
+
+  <div class="sec">
+    <h2>Método de estudio recomendado</h2>
+    <div class="steps">
+      <div><b>1. Entiende</b><span>Lee el procedimiento en Estudiar con las notas abiertas. Busca el porqué de cada paso y el orden.</span></div>
+      <div><b>2. Recita en voz alta</b><span>Sin mirar, con el callout primero. Destapa línea a línea y sé estricto al puntuarte.</span></div>
+      <div><b>3. Vuelve cuando toque</b><span>La app programa cada item según cómo lo sepas: lo que fallas vuelve hoy, lo que dominas, en días o semanas.</span></div>
+      <div><b>4. Mezcla</b><span>Escenarios, huecos y simulacro mezclan los procedimientos, como pasa en el simulador.</span></div>
+      <div><b>5. Poco y a menudo</b><span>Diez minutos al día rinden más que dos horas el día antes.</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ESTUDIAR -->
+<style>
+.study{display:grid;grid-template-columns:250px minmax(0,1fr);gap:24px;margin-top:22px}
+@media(max-width:860px){.study{grid-template-columns:minmax(0,1fr)}}
+.ilist{display:flex;flex-direction:column;gap:4px}
+@media(max-width:860px){.ilist{flex-direction:row;overflow-x:auto;padding-bottom:6px}.ilist button{flex:none}}
+.ilist button{display:flex;align-items:center;gap:10px;text-align:left;min-height:44px;padding:9px 12px;border-radius:2px;border:1px solid transparent;background:none;font-weight:600;font-size:15px}
+.ilist button:hover{background:var(--sf)}
+.ilist button[aria-pressed=true]{background:var(--sf);border-color:var(--ln);box-shadow:inset 3px 0 0 var(--acc)}
+.dot{width:9px;height:9px;border-radius:50%;flex:none}
+.dot.w{background:var(--red)}.dot.c{background:var(--amb)}
+.ph{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:flex-end;justify-content:space-between;margin-bottom:14px}
+.ph h2{font:700 clamp(22px,3vw,30px)/1.1 B612,sans-serif}
+.ph h2.w{color:var(--red)}.ph h2.c{color:light-dark(#b06d00,var(--amb))}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:16px}
+.fact{background:var(--sf);border-radius:2px;padding:12px 14px}
+.fact small{display:block;color:var(--acc);font:600 11px/1.6 Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.fact .co{font:700 17px/1.3 B612,sans-serif;color:var(--ink)}
+.seg{display:inline-flex;border:1px solid var(--ln);border-radius:2px;padding:3px;gap:3px;flex-wrap:wrap}
+.seg button{border:0;background:none;padding:8px 12px;border-radius:2px;font-size:14px;font-weight:600;color:var(--mu);min-height:38px}
+.seg button[aria-pressed=true]{background:var(--acc);color:var(--accink)}
+.seg button{letter-spacing:.02em}
+.tog{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:15px;min-height:44px;cursor:pointer}
+.tog input{width:20px;height:20px;accent-color:var(--acc)}
+.keys{margin:14px 0 0;padding-left:20px;font:400 19px/1.45 var(--serif)}
+.keys li{margin:6px 0}
+</style>
+<section class="view wrap" id="v-estudiar">
+  <h1 class="title">Estudiar</h1>
+  <p class="lead">Lo que va dentro de un recuadro es memoria: se ejecuta sin leer. El resto se hace después, con el ECAM o el QRH.</p>
+  <div class="study">
+    <div class="ilist" id="studyList" role="group" aria-label="Memory items"></div>
+    <div id="studyPanel"></div>
+  </div>
+</section>
+
+<!-- Panel ECAM shared styles -->
+<style>
+.ecam{background:var(--panel);color:#e8eef3;border-radius:2px;padding:16px 14px;font:400 15px/1.45 B612,sans-serif}
+.ln{padding:4px 10px 4px calc(10px + var(--d,0)*20px)}
+.ln .r{display:flex;align-items:baseline;gap:6px}
+.ln .it{flex:0 1 auto}
+.ln .dl{flex:1 1 20px;border-bottom:2px dotted #4a5968;transform:translateY(-4px);min-width:14px}
+.ln .ac{color:var(--cy);text-align:right;flex:0 1 auto;max-width:58%}
+.ln.c .r{font-weight:700;color:#fff}
+.ln.c .r::before{content:"";width:8px;height:8px;border-radius:50%;background:#fff;flex:none;transform:translateY(-1px);align-self:center}
+.ln.n .r{color:#c9d3dc}
+.ln.x .r{color:#fff}
+.ln.w{margin:4px 0}
+.ln.w .r{border:1px solid var(--amb);color:#ffd28a;padding:6px 8px;border-radius:4px}
+.ln.m{border:1.5px solid #dbe3ea;border-radius:0}
+.ln.m+.ln.m{border-top:0}
+.ln.m.fst{margin-top:4px}
+.why{display:block;color:#93a3b3;font:italic 400 14px/1.4 Montserrat,sans-serif;margin:3px 0 2px}
+.ecam.nonotes .why{display:none}
+.hide-bar{display:inline-block;height:12px;border-radius:3px;background:#2a3846;vertical-align:middle}
+.ln.cur{background:#3cc8e81f}
+.ln.miss{background:#e5484d2e}
+.ln.miss .r::after{content:"fallo";font:600 12px Montserrat,sans-serif;color:#ff8f92;margin-left:8px}
+.ln.tap{cursor:pointer}
+.ecam .vh{font:600 13px Montserrat,sans-serif;color:#93a3b3;margin:2px 10px 8px}
+.co-line{display:flex;gap:10px;align-items:baseline;padding:8px 10px 12px;border-bottom:1px solid #ffffff1a;margin-bottom:8px;font:700 15px B612,sans-serif}
+.co-line small{font:600 13px Montserrat,sans-serif;color:#93a3b3}
+.co-line .cv{color:#ffd28a}
+</style>
+
+<!-- RECITAR -->
+<style>
+.rbar{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;align-items:center;margin:20px 0 14px}
+.prog{height:6px;background:var(--sf);border-radius:2px;overflow:hidden;margin:6px 0 18px}
+.prog i{display:block;height:100%;background:var(--acc)}
+.grades{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-top:14px}
+.grades button{min-height:58px;border-radius:2px;border:1px solid var(--ln);background:var(--sf);font-weight:700;font-size:15px;line-height:1.2;padding:6px}
+.grades button small{display:block;font-weight:500;color:var(--mu);font-size:12.5px}
+.grades .g0{border-color:var(--red)}.grades .g3{border-color:var(--gr)}
+.ctrl{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.pick{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:8px;margin-top:14px}
+.pick button{display:flex;align-items:center;gap:10px;text-align:left;min-height:52px;padding:10px 14px;border:1px solid var(--ln);border-radius:2px;background:var(--sf);font-weight:600}
+.pick button:hover{border-color:var(--acc)}
+.pick button b{font-weight:600}
+.pick small{margin-left:auto;color:var(--mu);font-weight:500;font-size:13px;text-align:right}
+.done{background:var(--sf);border-radius:2px;padding:26px;text-align:center}
+.done b{font-family:var(--serif);font-weight:500}
+.done b{font-size:28px;display:block;margin-bottom:6px}
+</style>
+<section class="view wrap" id="v-recitar">
+  <h1 class="title">Recitar</h1>
+  <p class="lead">Di en voz alta el callout y cada línea recuadrada antes de destaparla. Toca una línea destapada si la fallaste. Al final, puntúate con sinceridad: eso decide cuándo vuelve.</p>
+  <div id="recArea"></div>
+</section>
+
+<!-- ORDENAR -->
+<style>
+.ordbox{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:16px}
+@media(max-width:760px){.ordbox{grid-template-columns:minmax(0,1fr)}}
+.olist{background:var(--panel);border-radius:2px;padding:10px;min-height:120px;display:flex;flex-direction:column;gap:6px}
+.olist h4{margin:2px 4px 4px;font:600 13px Montserrat,sans-serif;color:#93a3b3}
+.ost{display:flex;gap:10px;align-items:center;width:100%;text-align:left;min-height:46px;padding:8px 12px;border-radius:2px;border:1px solid #2c3a49;background:#121b25;color:#e8eef3;font:400 14.5px/1.3 B612,sans-serif}
+.ost:hover{border-color:var(--cy)}
+.ost i{font-style:normal;color:#93a3b3;font:700 13px Montserrat,sans-serif;width:18px;flex:none}
+.ost.ok{border-color:#35c97c;background:#35c97c22}.ost.ko{border-color:var(--red);background:#e5484d22}
+.ost .ac2{color:var(--cy)}
+select{font:inherit;font-size:16px;min-height:46px;padding:8px 12px;border-radius:2px;border:1px solid var(--ln);background:var(--sf);color:var(--ink);max-width:100%}
+</style>
+<section class="view wrap" id="v-ordenar">
+  <h1 class="title">Ordenar</h1>
+  <p class="lead">Toca los pasos en su orden. Toca uno ya colocado para devolverlo.</p>
+  <div class="row" style="margin-top:18px"><label for="seqSel" class="muted small">Secuencia</label><select id="seqSel"></select><button class="btn" id="seqRnd">Otra al azar</button></div>
+  <div id="ordArea"></div>
+</section>
+
+<!-- QUIZ shared -->
+<style>
+.qcard{border:1px solid var(--ln);background:var(--sf);border-radius:2px;padding:22px;margin-top:18px}
+.qtype{font:600 11.5px/1.3 Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+.qp{font:500 clamp(22px,2.6vw,27px)/1.25 var(--serif);margin:8px 0 16px}
+.qctx{background:var(--panel);color:#e8eef3;border-radius:2px;padding:12px 14px;margin:-4px 0 16px;font:400 15px/1.45 B612,sans-serif}
+.qctx .c2{color:#fff;font-weight:700}
+.qctx .ac{color:var(--cy)}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:12px;align-items:center;text-align:left;min-height:52px;padding:10px 14px;border-radius:2px;border:1px solid var(--ln);background:#3a3a3a;font-weight:600;font-size:16px}
+.opt:hover:not(:disabled){border-color:var(--acc)}
+.opt i{font-style:normal;font-size:13px;color:var(--mu);border:1px solid var(--ln);border-radius:6px;width:24px;height:24px;display:grid;place-items:center;flex:none}
+.opt.mono{font-family:B612,sans-serif;font-weight:400}
+.opt.ok{border-color:var(--gr);background:color-mix(in srgb,var(--gr) 14%,transparent)}
+.opt.ko{border-color:var(--red);background:color-mix(in srgb,var(--red) 14%,transparent)}
+.opt:disabled{cursor:default}
+.fb{margin-top:16px;padding:14px 16px;border-radius:2px;background:#262626;border-left:3px solid var(--acc)}
+.fb b{display:block;margin-bottom:4px}
+.fb.ok b{color:var(--gr)}.fb.ko b{color:var(--red)}
+.qhead{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center;margin-top:18px}
+.res{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:24px;align-items:start;margin-top:18px}
+@media(max-width:760px){.res{grid-template-columns:minmax(0,1fr)}}
+.score{background:var(--panel);color:#e8eef3;border-radius:2px;padding:22px;text-align:center}
+.score b{display:block;font:500 64px/1 var(--serif);color:var(--acc2)}
+.score span{color:#93a3b3}
+.err{border-top:1px solid var(--ln);padding:12px 0}
+.err p{margin:2px 0}
+.err .ans{color:var(--gr);font-weight:600}
+.err .yours{color:var(--red)}
+</style>
+<section class="view wrap" id="v-huecos">
+  <h1 class="title">Huecos</h1>
+  <p class="lead">Cada pregunta es una línea de memoria. Elige la acción exacta. Las que fallas vuelven a la cola de repaso de hoy.</p>
+  <div class="row" style="margin-top:18px"><div class="seg" id="hueFilter" role="group" aria-label="Qué items"></div></div>
+  <div id="hueArea"></div>
+</section>
+
+<section class="view wrap" id="v-escenarios">
+  <h1 class="title">Escenarios</h1>
+  <p class="lead">Lee la situación y decide qué memory item aplicas. Reconocer el disparador a tiempo es la mitad del procedimiento.</p>
+  <div id="escArea"></div>
+</section>
+
+<!-- CALLOUTS -->
+<style>
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--ln);vertical-align:top}
+th{font:600 11.5px Montserrat,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--acc)}
+td.cv{font:700 15px/1.35 B612,sans-serif;white-space:normal}
+.grp{margin-top:30px}
+.grp h3{font-size:24px;margin-bottom:6px}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px;border-bottom:1px solid var(--ln)}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:7em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:6.5em;margin-inline-start:-7em;white-space:normal;color:var(--mu);font:600 13px Montserrat,sans-serif}.stack td:empty{display:none}}
+</style>
+<section class="view wrap" id="v-callouts">
+  <h1 class="title">Callouts</h1>
+  <p class="lead">Los callouts anuncian el procedimiento y ponen a los dos pilotos en la misma página. Practica primero; la tabla de referencia está debajo.</p>
+  <div id="calArea"></div>
+  <div id="calRef"></div>
+</section>
+
+<section class="view wrap" id="v-simulacro">
+  <h1 class="title">Simulacro</h1>
+  <p class="lead">15 preguntas mezcladas: escenarios, huecos, callouts y secuencias. Al final ves tu nota, en qué items fallas y la respuesta correcta de cada error.</p>
+  <div id="simArea"></div>
+</section>
+
+<!-- AJUSTES -->
+<style>
+.set{display:grid;gap:22px;max-width:760px;margin-top:22px}
+.set section{border:1px solid var(--ln);border-radius:2px;padding:18px;background:var(--sf)}
+.set h3{font-size:24px;margin-bottom:6px}
+.set p{margin:0 0 12px;color:var(--mu);font-size:15px}
+textarea{width:100%;min-height:110px;font:14px/1.4 B612,monospace;padding:10px;border-radius:2px;border:1px solid var(--ln);background:#2a2a2a;color:var(--ink)}
+.msg{font-size:14px;font-weight:600;color:var(--gr);margin-top:8px;min-height:1.4em}
+</style>
+<section class="view wrap" id="v-ajustes">
+  <h1 class="title">Ajustes</h1>
+  <div class="set">
+    <section>
+      <h3>Tu avión</h3>
+      <p>El procedimiento TCAS cambia si el avión tiene la función AP/FD TCAS (el piloto automático sigue el RA). Elige la tuya; si no lo sabes, consúltalo en la documentación de tu operador.</p>
+      <div class="seg" id="setTcas" role="group" aria-label="Función AP/FD TCAS"><button data-v="fd">Con AP/FD TCAS</button><button data-v="nofd">Sin AP/FD TCAS</button></div>
+    </section>
+    <section>
+      <h3>Recitar</h3>
+      <p>Con pistas ves el nombre de cada línea y solo se tapa la acción. Sin pistas se tapa la línea entera.</p>
+      <label class="tog"><input type="checkbox" id="setHints"> Mostrar pistas al recitar</label><br>
+      <label class="tog"><input type="checkbox" id="setAll"> Incluir también las líneas que no son memoria</label>
+    </section>
+    <section>
+      <h3>Copia de tu progreso</h3>
+      <p>El progreso se guarda solo en este navegador. Cópialo para pasarlo a otro dispositivo y pégalo allí.</p>
+      <div class="row"><button class="btn" id="expBtn">Copiar progreso</button></div>
+      <textarea id="impTxt" aria-label="Pega aquí tu progreso" placeholder="Pega aquí el progreso copiado en otro dispositivo"></textarea>
+      <div class="row" style="margin-top:8px"><button class="btn" id="impBtn">Cargar progreso</button><button class="btn" id="rstBtn">Borrar todo el progreso</button></div>
+      <div class="msg" id="setMsg" role="status"></div>
+    </section>
+  </div>
+</section>
+
+</main>
+
+<style>
+footer{border-top:1px solid #000;background:var(--hd)}
+footer .wrap{padding:22px 18px;color:var(--mu);font-size:14px}
+footer p{margin:4px 0;max-width:90ch}
+</style>
+<style>
+.cta{background:var(--panel);border-top:1px solid #000}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;padding:34px 18px;align-items:center}
+@media(max-width:760px){.cta .wrap{grid-template-columns:minmax(0,1fr)}}
+.cta h2{font-size:clamp(26px,3vw,32px);margin-bottom:8px}
+.cta p{margin:0;color:#e6e6e6;max-width:60ch}
+.cta .row{justify-content:flex-start}
+</style>
+<section class="cta" aria-label="Más de Aviador y Piloto"><div class="wrap">
+  <div>
+    <h2>¿Te está sirviendo?</h2>
+    <p>Hago esta herramienta y el blog en mis días libres, entre vuelo y vuelo. Si te apuntas a la newsletter, te aviso cuando añada procedimientos y ejercicios nuevos, y te llega cada quince días lo último del blog.</p>
+    <p style="margin-top:10px">Y si te ha ahorrado alguna hora de estudio antes del simulador, puedes invitarme a un café. Ayuda a mantener la app gratis y sin anuncios.</p>
+  </div>
+  <div class="row">
+    <a class="btn p" href="https://www.aviadorypiloto.com/p/newsletter.html?utm_source=memory-items&utm_medium=app" target="_top">Apuntarme a la newsletter</a>
+    <a class="btn" href="https://www.aviadorypiloto.com/?utm_source=memory-items&utm_medium=app" target="_top">Ir al blog</a>
+    <a class="btn" href="https://ko-fi.com/aviadorypiloto" target="_blank" rel="noopener">☕ Invítame a un café</a>
+  </div>
+</div></section>
+<footer><div class="wrap">
+  <p style="font:500 22px/1.2 var(--serif);color:var(--ink);margin-bottom:10px">Una herramienta de <a href="https://www.aviadorypiloto.com/" target="_top">Aviador y Piloto</a>, hecha por un primer oficial de A320</p>
+  <p><b>Herramienta de estudio no oficial.</b> Resume con palabras propias las acciones de memoria del Airbus A320 tal como se enseñan en general. No es documentación oficial de Airbus ni de ninguna aerolínea, y puede no coincidir con la revisión vigente de tu operador ni con la configuración de tu avión.</p>
+  <p>Manda siempre la documentación de tu operador (FCOM, QRH y procedimientos de la compañía). El progreso se guarda solo en este navegador. ¿Ves un error? <a href="https://www.aviadorypiloto.com/p/formulario-de-contacto.html" target="_top">Escríbeme</a>.</p>
+</div></footer>
+
+<script>
+{
+/* ---------- DATA ----------
+   Textos propios de Aviador y Piloto. No reproduce el FCOM: resume las acciones de memoria
+   del A320 y las explica con palabras propias. Manda siempre la documentación de tu operador. */
+const a=(d,m,i,x,w)=>({t:'a',d,m,i,x,w});
+const c=(d,m,x,s)=>({t:'c',d,m,x,s});
+const n=(d,m,x,w)=>({t:'n',d,m,x,w});
+const q=(d,x,s)=>({t:'n',d,m:0,x,cue:1,s});
+const b=(d,x,w)=>({t:'x',d,m:1,x,w});
+const k=(d,x)=>({t:'w',d,m:0,x});
+
+const raNoMode=(d,suf)=>[
+  c(d,0,'Cualquier RA, salvo un CLIMB RA en aproximación con CONF 3 o FULL:','RA'+suf),
+  a(d+1,1,'AP (si conectado)','OFF'),
+  a(d+1,1,'BOTH FDs','OFF'),
+  n(d+1,1,'Responde rápido, pero con suavidad.'),
+  a(d+1,1,'VERTICAL SPEED','ADJUST / MAINTAIN','Lleva la aguja a la zona verde o, al menos, fuera de la roja. Sin maniobras bruscas: si hace falta, tienes todo el margen de velocidades entre Vαmax y VMAX.'),
+  c(d,0,'CLIMB RA en aproximación con CONF 3 o FULL:','CLIMB RA en aproximación'+suf),
+  a(d+1,1,'GO-AROUND','PERFORM'),
+  q(d+1,'Sigue el modo SRS del go-around.'),
+  a(d+1,1,'VERTICAL SPEED','MONITOR','Que la velocidad vertical no entre en la zona roja; si entra, tomas los mandos.'),
+  q(d,'Los avisos de pérdida, GPWS y windshear tienen prioridad sobre el RA.','Tras el RA'+suf),
+  a(d,1,'ATC','NOTIFY'),
+  c(d,0,'Al oír CLEAR OF CONFLICT:','Clear of conflict'+suf),
+  a(d+1,1,'ATC','NOTIFY'),
+  a(d+1,1,'LATERAL / VERTICAL GUIDANCE','ADJUST','Vuelves a la navegación normal según la autorización del ATC.'),
+  a(d+1,1,'AP/FD','AS RQRD','Reconecta el AP/FD si lo necesitas.')
+];
+const raHead=[
+  q(0,'Sigue siempre las órdenes del RA, aunque te lleven a cruzar la altitud del intruso.'),
+  k(0,'OJO · El otro avión también puede llevar TCAS y estar maniobrando de forma coordinada contigo. Si no sigues tu RA, la separación puede desaparecer.')
+];
+
+const ITEMS=[
+{id:'ws',t:'WINDSHEAR · REACTIVO',sh:'Windshear',lv:'w',cat:'SURV',p:1,
+ co:'WINDSHEAR TOGA',cw:'Al detectar el windshear',
+ trg:'Aviso rojo WINDSHEAR en el PFD con alerta sonora, o windshear que detecta la propia tripulación.',
+ err:'Querer «limpiar» el avión (flaps o tren) dentro del windshear, o no esperar a salir de él para recuperar el ascenso normal.',
+ keys:['En la carrera de despegue la alerta está inhibida: el reconocimiento depende de ti.','Antes de V1, con variaciones fuertes de velocidad y de su tendencia: despegue abortado. Ojo, porque V1 puede llegar antes o después de lo esperado.','Después de V1: TOGA, rotar en VR y seguir el SRS. En vuelo: TOGA, el AP se mantiene si estaba conectado y se sigue el SRS.','Si no hay barras del director de vuelo: unos 17,5° de pitch y más si hace falta para no perder altura.','Nada de tocar la configuración hasta salir del windshear.'],
+ L:[
+  c(0,0,'Despegue, antes de V1:','Despegue · antes de V1'),
+  b(1,'VARIACIONES FUERTES DE VELOCIDAD → RECHAZAR EL DESPEGUE','La alerta sonora no suena en la carrera: aquí manda lo que ves. Comprueba que te queda pista para parar.'),
+  c(0,0,'Despegue, después de V1:','Despegue · después de V1'),
+  a(1,1,'THR LEVERS','TOGA'),
+  a(1,1,'AT VR','ROTATE'),
+  a(1,1,'SRS','FOLLOW','Si hace falta, palanca atrás a fondo. Sin barras del FD, busca unos 17,5° de pitch y aumenta si pierdes altura.'),
+  c(0,0,'En vuelo: ascenso inicial o aterrizaje:','En vuelo'),
+  a(1,1,'THR LEVERS TOGA','SET / CONFIRM'),
+  a(1,1,'AP (si conectado)','KEEP ON','El AP se desconecta solo si el ángulo de ataque supera alpha prot.'),
+  a(1,1,'SRS','FOLLOW','Igual que en el despegue: palanca a fondo si hace falta y, sin FD, unos 17,5° y más si es necesario.'),
+  b(1,'NO CAMBIAR LA CONFIGURACIÓN (slats/flaps, tren) HASTA SALIR DEL WINDSHEAR'),
+  b(1,'VIGILAR TRAYECTORIA Y VELOCIDAD'),
+  b(1,'FUERA DEL WINDSHEAR: RECUPERAR EL ASCENSO NORMAL CON SUAVIDAD')
+ ]},
+{id:'tawsw',t:'TAWS · PULL UP',sh:'TAWS pull up',lv:'w',cat:'SURV',p:1,
+ co:'PULL UP TOGA',cw:'En cuanto se inicia la maniobra de escape',
+ trg:'Cualquier alerta PULL UP del TAWS (PULL UP, TERRAIN AHEAD PULL UP, OBSTACLE AHEAD PULL UP…).',
+ err:'Hacer la maniobra a medias: TOGA sin palanca atrás a fondo, o al revés, o dejar los speedbrakes fuera.',
+ keys:['Las cinco primeras acciones son a la vez: AP fuera, morro arriba a fondo, TOGA, speedbrakes recogidos y alas niveladas.','La palanca se lleva atrás del todo y se mantiene ahí.','Con alas niveladas el avión asciende mejor. Girar solo si es lo más seguro o si oyes AVOID TERRAIN / AVOID OBSTACLE.','Las interferencias GPS pueden provocar alertas TAWS falsas, pero en el momento se trata como real.'],
+ L:[
+  c(0,0,'Alerta PULL UP del TAWS. A la vez:'),
+  a(1,1,'AP','OFF'),
+  a(1,1,'PITCH','PULL UP','Palanca atrás a fondo y mantenerla.'),
+  a(1,1,'THR LEVERS','TOGA'),
+  a(1,1,'SPEEDBRAKES','CHECK RETRACTED'),
+  a(1,1,'BANK','WINGS LEVEL / ADJUST','Alas niveladas para el mejor ascenso. Ajusta el alabeo si girar es lo más seguro o si oyes AVOID TERRAIN o AVOID OBSTACLE.'),
+  b(1,'NO CAMBIAR LA CONFIGURACIÓN HASTA ESTAR LIBRE DEL OBSTÁCULO')
+ ]},
+{id:'tawsc',t:'TAWS · AVISOS ÁMBAR',sh:'TAWS ámbar',lv:'c',cat:'SURV',p:1,
+ co:'PULL UP TOGA',cw:'Solo si se inicia la maniobra de escape',
+ trg:'Avisos ámbar: TERRAIN, TOO LOW TERRAIN, CAUTION TERRAIN u OBSTACLE, SINK RATE, DON\'T SINK, TOO LOW GEAR/FLAPS y GLIDESLOPE.',
+ err:'Limitarse a corregir la trayectoria de noche o en IMC, cuando un aviso de terreno pide la maniobra completa.',
+ keys:['Aviso de terreno de noche o en IMC: la misma maniobra que el PULL UP.','De día, en VMC y viendo el terreno: corrige la trayectoria hasta que calle el aviso.','SINK RATE y GLIDESLOPE: por encima de 1 000 ft AAL en IMC (500 ft en VMC) se corrige; por debajo, se valora el go-around.','TOO LOW GEAR o TOO LOW FLAPS: go-around.'],
+ L:[
+  c(0,0,'Avisos de terreno u obstáculo (TERRAIN, TOO LOW TERRAIN, CAUTION TERRAIN/OBSTACLE…):'),
+  c(1,0,'De noche o en IMC:','Terreno · noche o IMC'),
+  a(2,1,'AP','OFF'),
+  a(2,1,'PITCH','PULL UP'),
+  a(2,1,'THR LEVERS','TOGA'),
+  a(2,1,'SPEEDBRAKES','CHECK RETRACTED'),
+  a(2,1,'BANK','WINGS LEVEL / ADJUST'),
+  b(2,'NO CAMBIAR LA CONFIGURACIÓN HASTA ESTAR LIBRE DEL OBSTÁCULO'),
+  c(1,0,'De día, en VMC y con el terreno a la vista:','Terreno · día y VMC'),
+  a(2,1,'FLIGHT PATH','ADJUST','Pitch, alabeo y empuje hasta que calle el aviso.'),
+  c(0,0,'SINK RATE','Sink rate'),
+  c(1,0,'Por encima de 1 000 ft AAL en IMC o 500 ft AAL en VMC:'),
+  a(2,1,'FLIGHT PATH','ADJUST'),
+  c(1,0,'Por debajo de esas alturas:'),
+  a(2,1,'GO-AROUND','CONSIDER'),
+  c(0,0,'DON\'T SINK','Don\'t sink'),
+  a(1,1,'FLIGHT PATH','ADJUST'),
+  c(0,0,'TOO LOW GEAR / TOO LOW FLAPS','Too low gear / flaps'),
+  a(1,1,'GO-AROUND','PERFORM'),
+  c(0,0,'GLIDESLOPE','Glideslope'),
+  c(1,0,'Por encima de 1 000 ft AAL en IMC o 500 ft AAL en VMC:'),
+  a(2,1,'FLIGHT PATH','ADJUST','Reduce la desviación respecto a la senda.'),
+  c(2,0,'Si la aproximación exige ir por debajo de la senda a propósito:'),
+  a(3,1,'G/S MODE','OFF'),
+  c(1,0,'Por debajo de esas alturas:'),
+  a(2,1,'GO-AROUND','CONSIDER')
+ ]},
+{id:'stall',t:'STALL RECOVERY',sh:'Stall recovery',lv:'w',cat:'MISC',p:1,
+ co:'STALL, I HAVE CONTROL',cw:'En cuanto aparece cualquier indicación de pérdida',
+ trg:'Cualquier indicación de pérdida: aviso sonoro, aviso en el PFD, buffet…',
+ err:'Tirar de la palanca o meter empuje antes de bajar el morro.',
+ keys:['No esperes a sumar varias señales: con una indicación de pérdida, se aplica.','En un upset, si el avión está en pérdida, esto va antes que cualquier otra técnica.','Lo primero es bajar el morro para reducir el ángulo de ataque. Si no hay autoridad suficiente, puede hacer falta reducir empuje.','Fuera de pérdida: empuje con suavidad, speedbrakes recogidos y trayectoria recuperada sin brusquedades.','En limpio y por debajo de 20 000 ft: FLAPS 1.'],
+ L:[
+  a(0,1,'NOSE DOWN PITCH','APPLY','Reduce el ángulo de ataque. Si no hay autoridad suficiente para bajar el morro, puede hacer falta reducir empuje.'),
+  a(0,1,'BANK','WINGS LEVEL'),
+  c(0,0,'Fuera de pérdida (sin indicaciones):'),
+  a(1,1,'THRUST','INCREASE SMOOTHLY','Con un motor parado, compensa la asimetría con pedal poco a poco.'),
+  a(1,1,'SPEEDBRAKES','CHECK RETRACTED'),
+  a(1,1,'FLIGHT PATH','RECOVER SMOOTHLY'),
+  c(1,0,'En configuración limpia y por debajo de 20 000 ft:'),
+  a(2,1,'FLAPS 1','SELECT','Si hay riesgo de tocar el suelo, en cuanto estés claramente fuera de pérdida establece con suavidad un ascenso positivo.')
+ ]},
+{id:'tcasra',t:'TCAS · RESOLUTION ADVISORY',sh:'TCAS RA',lv:'w',cat:'SURV',p:1,
+ co:null,cw:'Sin callout propio: el callout se hace al saltar el TA',
+ trg:'Aviso de resolución (RA): órdenes verticales como CLIMB, CLIMB o DESCEND, DESCEND.',
+ err:'Desobedecer el RA por ver al tráfico, por una instrucción del ATC o por no querer cruzar su altitud.',
+ keys:['El RA se sigue siempre, aunque cruces la altitud del intruso: el otro avión puede estar maniobrando en coordinación contigo.','RA preventivo: velocidad vertical fuera de la zona roja. RA correctivo: sal de la roja y quédate en la verde.','CLIMB RA en aproximación con CONF 3 o FULL: go-around y SRS.','Los avisos de pérdida, GPWS y windshear mandan sobre el RA.','Con CLEAR OF CONFLICT: aviso al ATC y vuelta a la autorización.'],
+ v:[
+  {k:'fd',n:'Con función AP/FD TCAS',L:[...raHead,
+   c(0,0,'Con el modo AP/FD TCAS disponible (el AP/FD sigue el RA):'),
+   c(1,0,'Cualquier RA, salvo un CLIMB RA en aproximación con CONF 3 o FULL:','RA · modo AP/FD TCAS'),
+   c(2,0,'Con el AP desconectado:'),
+   a(3,1,'FD ORDERS','FOLLOW'),
+   n(3,1,'Se puede conectar el AP.'),
+   a(2,1,'VERTICAL SPEED','MONITOR','RA preventivo: fuera de la zona roja. RA correctivo: sal de la roja y quédate en la verde.'),
+   k(2,'OJO · Si durante el RA la velocidad vertical no llega a la zona verde, el PF desconecta el AP y corrige a mano.'),
+   c(1,0,'CLIMB RA en aproximación con CONF 3 o FULL:','CLIMB RA en aproximación · modo AP/FD TCAS'),
+   a(2,1,'GO-AROUND','PERFORM','El modo AP/FD TCAS se desconecta: deja de seguir el RA.'),
+   q(2,'Sigue el modo SRS del go-around.'),
+   a(2,1,'VERTICAL SPEED','MONITOR'),
+   q(1,'Los avisos de pérdida, GPWS y windshear tienen prioridad.','Tras el RA · modo AP/FD TCAS'),
+   a(1,1,'ATC','NOTIFY'),
+   c(1,0,'Al oír CLEAR OF CONFLICT:','Clear of conflict · modo AP/FD TCAS'),
+   a(2,1,'AP/FD','MONITOR / FOLLOW'),
+   a(2,1,'ATC','NOTIFY'),
+   a(2,1,'LATERAL / VERTICAL GUIDANCE','ADJUST','Modo vertical u objetivo de velocidad vertical según la última autorización.'),
+   a(2,1,'SPEED','ADJUST','Ajusta la velocidad y vuelve a velocidad gestionada cuando toque.'),
+   c(0,0,'Si el modo AP/FD TCAS no está disponible:'),
+   ...raNoMode(1,' · modo no disponible')]},
+  {k:'nofd',n:'Sin función AP/FD TCAS',L:[...raHead,...raNoMode(0,'')]}
+ ]},
+{id:'tcasta',t:'TCAS · TRAFFIC ADVISORY',sh:'TCAS TA',lv:'c',cat:'SURV',p:1,
+ co:'TCAS BLUE · TCAS, I HAVE CONTROL',cw:'«TCAS blue» si el modo AP/FD TCAS arma; «TCAS, I have control» si no arma o el avión no tiene esa función',
+ trg:'Aviso de tráfico (TA): TRAFFIC, TRAFFIC.',
+ err:'Maniobrar solo por un TA.',
+ keys:['Un TA nunca justifica una maniobra por sí solo.','Con la función AP/FD TCAS: comprueba que el modo TCAS arma en el FMA.','Si no arma, prepárate para desconectar el AP si salta un RA y seguir el TCAS a mano.','Con el A/THR desconectado se recomienda conectarlo antes de un posible RA.'],
+ v:[
+  {k:'fd',n:'Con función AP/FD TCAS',L:[
+   a(0,1,'TCAS MODE','CHECK ARMED'),
+   n(0,0,'Si no arma, prepárate para desconectar el AP si salta un RA y seguir el TCAS a mano.'),
+   c(0,0,'Con el A/THR desconectado:'),
+   a(1,0,'A/THR','ON','Recomendado, para evitar el aviso A/THR LIMITED cuando el RA lo conecte automáticamente.'),
+   q(0,'No maniobres solo por un TA.')]},
+  {k:'nofd',n:'Sin función AP/FD TCAS',L:[q(0,'No maniobres solo por un TA.')]}
+ ]},
+{id:'uns',t:'UNRELIABLE SPEED INDICATION',sh:'Unreliable speed',lv:'c',cat:'NAV',p:0,
+ co:'UNRELIABLE SPEED',cw:'Al identificar la situación',
+ trg:'Velocidades no fiables que comprometen la conducción segura del vuelo.',
+ err:'Aplicar los memory items cuando el vuelo no está comprometido, o tardar en desconectar los automatismos cuando sí lo está.',
+ keys:['La parte de memoria solo se aplica si la conducción segura del vuelo se ve afectada.','Pitch y empuje según la fase: 15°/TOGA por debajo de la altitud de reducción de empuje; 10°/CLB por encima y por debajo de FL100; 5°/CLB por encima de FL100.','Flaps: se mantienen; si vas en FULL, pasas a 3 y mantienes.','En la MSA o la altitud de circuito, o por encima, se nivela para identificar el fallo con las tablas del QRH: esa parte ya no es memoria.'],
+ L:[
+  c(0,1,'Si la conducción segura del vuelo se ve afectada:'),
+  a(1,1,'AP','OFF'),
+  a(1,1,'A/THR','OFF'),
+  a(1,1,'FD','OFF'),
+  c(1,1,'PITCH / THRUST:'),
+  a(2,1,'Por debajo de THR RED ALT','15° / TOGA'),
+  a(2,1,'Encima de THR RED ALT, debajo de FL100','10° / CLB'),
+  a(2,1,'Encima de THR RED ALT y de FL100','5° / CLB'),
+  a(1,1,'FLAPS (CONF 0, 1, 2 o 3)','MAINTAIN'),
+  a(1,1,'FLAPS (CONF FULL)','CONF 3, MAINTAIN'),
+  a(1,1,'SPEEDBRAKES','CHECK RETRACTED'),
+  a(1,1,'L/G','UP'),
+  b(1,'EN LA MSA O ALTITUD DE CIRCUITO, O POR ENCIMA: NIVELAR PARA EL TROUBLESHOOTING'),
+  n(0,0,'Después, procedimiento leído: tablas de pitch/empuje del QRH para nivelar e identificación del ADR afectado.')
+ ]},
+{id:'stlo',t:'STALL WARNING AT LIFT-OFF',sh:'Stall en el lift-off',lv:'w',cat:'MISC',p:0,
+ co:'STALL, TOGA 15°',cw:'Al saltar el aviso',
+ trg:'Aviso de pérdida justo en el lift-off.',
+ err:'Bajar el morro por reflejo: aquí se mantienen 15° con TOGA.',
+ keys:['Tres acciones a la vez: TOGA, 15° de pitch y alas niveladas.','El propio callout resume el procedimiento: «STALL, TOGA 15°».'],
+ L:[a(0,1,'THRUST','TOGA'),q(0,'A la vez:'),a(0,1,'PITCH ATTITUDE','15°'),a(0,1,'BANK','WINGS LEVEL')]},
+{id:'emd',t:'EMERGENCY DESCENT',sh:'Emergency descent',lv:'w',cat:'MISC',p:0,
+ co:'EMERGENCY DESCENT',cw:'Al iniciar el descenso',
+ trg:'Hace falta descender de inmediato, por ejemplo por una pérdida de presurización.',
+ err:'Empezar el descenso antes de ponerse la máscara de oxígeno.',
+ keys:['Primero tu oxígeno: máscaras de la tripulación puestas.','Sin A/THR activo, palancas a IDLE antes de sacar los speedbrakes.','Nivel máximo: FL100 o MEA/MORA, lo que sea más alto.','El resto (velocidad, ATC, aviso a la cabina, 7700, oxígeno de pasajeros) va en el procedimiento leído.'],
+ L:[
+  a(0,1,'CREW OXY MASKS','USE'),
+  a(0,1,'SIGNS','ON'),
+  a(0,1,'EMER DESCENT','INITIATE'),
+  c(0,0,'Si el A/THR no está activo:'),
+  a(1,1,'THR LEVERS','IDLE'),
+  a(0,1,'SPD BRK','FULL'),
+  n(0,0,'Con el descenso establecido sigue el procedimiento leído. Nivel máximo: FL100 o MEA/MORA.')
+ ]},
+{id:'lob',t:'LOSS OF BRAKING',sh:'Loss of braking',lv:'w',cat:'BRAKES',p:0,
+ co:'LOSS OF BRAKING',cw:'Al detectar que no frena',
+ trg:'El avión no frena.',
+ err:'Quitar el anti-skid con los pedales pisados: la frenada que llega es brusca.',
+ keys:['Suelta los pedales antes de quitar el anti-skid: al pasar al frenado alternativo evitas una frenada brusca.','El A/SKID OFF lo ordena el PF y lo ejecuta el PM.','El sistema alternativo limita la presión de frenos: vigila el indicador.','Si sigue sin frenar: freno de aparcamiento con aplicaciones cortas y sucesivas.'],
+ L:[
+  c(0,0,'Si no hay frenada:'),
+  a(1,1,'REV','MAX','Si hace falta, puedes mantener reversa máxima hasta parar.'),
+  a(1,1,'BRAKE PEDALS','RELEASE','Antes de quitar el anti-skid, para que el paso al frenado alternativo no dé un tirón.'),
+  a(1,1,'A/SKID OFF','ORDER','Lo ordena el PF y lo ejecuta el PM.'),
+  a(1,1,'A/SKID & N/W STRG','OFF'),
+  a(1,1,'BRAKE PEDALS','PRESS'),
+  a(1,1,'MAX BRK PR','1000 PSI','El frenado alternativo limita la presión: vigila el indicador de presión de frenos.'),
+  c(1,0,'Si sigue sin frenar:'),
+  a(2,1,'PARKING BRAKE','USE','Aplicaciones cortas y sucesivas.')
+ ]}
+];
+const BY=Object.fromEntries(ITEMS.map(i=>[i.id,i]));
+
+const SCEN=[
+ {s:'Tras la toma, con las reversas abiertas, pisas los frenos y el avión no decelera.',a:'lob',e:'Callout "LOSS OF BRAKING". REV MAX, suelta los pedales, el PF ordena A/SKID OFF, el PM pone A/SKID & N/W STRG en OFF, pedales y máximo 1 000 PSI.'},
+ {s:'En un RTO a alta velocidad, el autobrake no actúa y los pedales tampoco frenan.',a:'lob',e:'Sin frenada, aplica LOSS OF BRAKING. Si sigue sin frenar, PARK BRAKE con aplicaciones cortas y sucesivas.'},
+ {s:'FL370. La altitud de cabina sube sin control y no consigues frenarla.',a:'emd',e:'Callout "EMERGENCY DESCENT". Primero CREW OXY MASKS USE, SIGNS ON, EMER DESCENT INITIATE; sin A/THR, palancas a IDLE; SPD BRK FULL.'},
+ {s:'Crucero a FL350, de noche y en IMC: buffet fuerte y suena el aviso de pérdida.',a:'stall',e:'Callout "STALL, I have control". Morro abajo para reducir el ángulo de ataque y alas niveladas; fuera de pérdida, empuje suave.'},
+ {s:'Recuperando un upset nose high a FL350, aparece "STALL STALL" en el PFD.',a:'stall',e:'Si el avión está en pérdida, STALL RECOVERY va primero, antes de cualquier otra técnica de recuperación.'},
+ {s:'Justo en el lift-off suena el aviso de pérdida.',a:'stlo',e:'Callout "STALL, TOGA 15°": TOGA y, a la vez, 15° de pitch y alas niveladas.'},
+ {s:'En el ascenso inicial, las velocidades de los dos PFD y del standby no coinciden y fluctúan. El avión es difícil de controlar.',a:'uns',e:'Callout "UNRELIABLE SPEED". Con la conducción segura del vuelo afectada: AP, A/THR y FD OFF, y pitch/empuje según la fase.'},
+ {s:'De noche, en IMC, a 2 500 ft el TAWS anuncia "TERRAIN AHEAD".',a:'tawsc',e:'Aviso de terreno de noche o en IMC: la misma maniobra que el PULL UP. AP OFF, pull up, TOGA, speedbrake retraído y alas niveladas o ajustar.'},
+ {s:'De día, en VMC y con el terreno a la vista: "CAUTION TERRAIN".',a:'tawsc',e:'De día y en VMC con terreno y obstáculos a la vista: FLIGHT PATH ADJUST para silenciar el aviso.'},
+ {s:'En final, en IMC, a 700 ft AAL: "SINK RATE".',a:'tawsc',e:'Por debajo de 1 000 ft AAL en IMC: GO-AROUND CONSIDER.'},
+ {s:'En la aproximación suena "TOO LOW GEAR".',a:'tawsc',e:'TOO LOW GEAR o TOO LOW FLAPS: GO-AROUND PERFORM.'},
+ {s:'Aproximación ILS en IMC: "GLIDESLOPE" a 1 500 ft AAL.',a:'tawsc',e:'Por encima de 1 000 ft AAL en IMC: ajusta la trayectoria para reducir la desviación de la senda.'},
+ {s:'Tras un go-around, mientras asciendes, suena "DON\'T SINK".',a:'tawsc',e:'DON\'T SINK: FLIGHT PATH ADJUST, pitch y empuje hasta silenciar el aviso.'},
+ {s:'RNP LNAV con un QNH erróneo: vas por debajo del perfil y suena "TERRAIN TERRAIN PULL UP".',a:'tawsw',e:'Callout "PULL UP TOGA". AP OFF, pull up a fondo, TOGA, speedbrake retraído, alas niveladas o ajustar. No cambies configuración hasta estar libre.'},
+ {s:'En descenso suena "TRAFFIC, TRAFFIC" y el modo TCAS arma en el FMA.',a:'tcasta',e:'Callout "TCAS blue". No maniobres solo por un TA.'},
+ {s:'Ascendiendo por FL120, el TCAS ordena "CLIMB, CLIMB".',a:'tcasra',e:'Sigue el RA aunque cruces la altitud del intruso. Velocidad vertical fuera de la zona roja y, si es correctivo, en la verde.'},
+ {s:'En final con CONF FULL, a 1 500 ft, el TCAS ordena "CLIMB, CLIMB".',a:'tcasra',e:'CLIMB RA en aproximación con CONF 3 o FULL: GO-AROUND PERFORM y seguir el SRS.'},
+ {s:'En la carrera de despegue, antes de V1, la velocidad varía mucho y su tendencia también.',a:'ws',e:'La alerta está inhibida en la carrera: el reconocimiento es tuyo. Antes de V1, con variaciones significativas: rechaza el despegue.'},
+ {s:'Justo después de subir el tren: WINDSHEAR rojo en el PFD y aviso aural.',a:'ws',e:'Callout "WINDSHEAR TOGA". THR LEVERS AT TOGA, AP si estaba conectado se mantiene, seguir el SRS, sin cambiar configuración.'},
+ {s:'En final el viento cambia de golpe, la velocidad sube y baja mucho y no salta ninguna alerta.',a:'ws',e:'El procedimiento se aplica si los sistemas o la tripulación detectan windshear. TOGA y SRS, sin cambiar configuración.'}
+];
+
+const CALLS=[
+ {g:'Memory items',i:'tawsw',q:'TAWS: en cuanto se plantea la maniobra de escape',a:'PULL UP TOGA'},
+ {g:'Memory items',i:'ws',q:'Reactive windshear warning',a:'WINDSHEAR TOGA'},
+ {g:'Memory items',i:'uns',q:'Unreliable speed indication',a:'UNRELIABLE SPEED'},
+ {g:'Memory items',i:'tcasta',q:'TA con el modo AP/FD TCAS armado',a:'TCAS blue'},
+ {g:'Memory items',i:'tcasta',q:'TA y el modo AP/FD TCAS no arma, o el avión no tiene esa función',a:'TCAS, I have control'},
+ {g:'Memory items',i:'emd',q:'Emergency descent',a:'EMERGENCY DESCENT'},
+ {g:'Memory items',i:'lob',q:'Loss of braking',a:'LOSS OF BRAKING'},
+ {g:'Memory items',i:'stall',q:'Se reconoce cualquier indicación de pérdida',a:'STALL, I have control'},
+ {g:'Memory items',i:'stlo',q:'Stall warning at lift-off',a:'STALL, TOGA 15°'},
+ {g:'Llamadas de emergencia',q:'PA: el sobrecargo, u otro TCP, debe ir a la cabina de vuelo',a:'PURSER TO COCKPIT, PLEASE!'},
+ {g:'Llamadas de emergencia',q:'PA: puede ser necesaria una evacuación en breve',a:'ATTENTION CREW! AT STATIONS!'},
+ {g:'Llamadas de emergencia',q:'PA: el comandante decide que no hace falta evacuar',a:'CABIN CREW AND PASSENGERS REMAIN SEATED!'},
+ {g:'Llamadas de emergencia',q:'PA: el comandante ordena una evacuación inmediata',a:'EVACUATE, EVACUATE'},
+ {g:'Despegue y RTO',q:'Fallo antes de V1: el CAPT decide continuar',a:'GO'},
+ {g:'Despegue y RTO',q:'Fallo antes de V1: el CAPT decide rechazar',a:'STOP'},
+ {g:'Despegue y RTO',q:'RTO: las reversas se despliegan con normalidad (F/O)',a:'REVERSE GREEN'},
+ {g:'Despegue y RTO',q:'RTO: la reversa de un motor no se despliega como debe (F/O)',a:'NO REVERSE ENGINE __'},
+ {g:'Despegue y RTO',q:'RTO: la deceleración se siente y se confirma en el PFD (F/O)',a:'DECEL'},
+ {g:'Despegue y RTO',q:'RTO: fallo o sin deceleración positiva (F/O)',a:'NO DECEL'},
+ {g:'Despegue y RTO',q:'RTO: el CAPT usa los pedales y el F/O no ha dicho AUTOBRAKE OFF',a:'MANUAL BRAKING'},
+ {g:'Despegue y RTO',q:'RTO: el autobrake no actúa o se desconecta, y el CAPT no ha dicho MANUAL BRAKING (F/O)',a:'AUTOBRAKE OFF'},
+ {g:'ECAM',q:'El PF pide aplicar el procedimiento ECAM',a:'ECAM ACTION'},
+ {g:'ECAM',q:'El PM pide confirmar que todo está hecho y revisado en un sistema',a:'CLEAR __ ?'},
+ {g:'ECAM',q:'El PF necesita al PM para otra cosa durante el ECAM',a:'STOP ECAM'},
+ {g:'ECAM',q:'El PF está listo para retomar el ECAM',a:'CONTINUE ECAM'},
+ {g:'ECAM',q:'El PM anuncia que todas las acciones aplicables están hechas',a:'ECAM ACTIONS COMPLETE'},
+ {g:'ECAM',q:'El PF confirma que se puede quitar la página de STATUS',a:'REMOVE STATUS'}
+];
+
+/* ---------- STATE ---------- */
+const KEY='mi-a320-v1';
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+const addDays=(s,nn)=>{const [y,m,d]=s.split('-').map(Number);const t=new Date(y,m-1,d+nn);return t.getFullYear()+'-'+String(t.getMonth()+1).padStart(2,'0')+'-'+String(t.getDate()).padStart(2,'0')};
+const dayDiff=(x,y)=>{const p=s=>{const [a1,b1,c1]=s.split('-').map(Number);return new Date(a1,b1-1,c1).getTime()};return Math.round((p(x)-p(y))/864e5)};
+const fresh=()=>({v:1,items:{},lines:{},stats:{},days:[],tcas:'fd',hints:false,all:false,ans:[]});
+let S=fresh();
+try{const r=localStorage.getItem(KEY);if(r){S=Object.assign(fresh(),JSON.parse(r))}}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const INT=[0,1,2,4,7,15,30,60];
+const it=id=>S.items[id]||(S.items[id]={b:0,due:'',reps:0,laps:0});
+const isDue=id=>{const x=S.items[id];return !x||!x.due||x.due<=today()};
+const mast=id=>Math.min(1,(S.items[id]?.b||0)/5);
+const studied=()=>{const t=today();if(!S.days.includes(t)){S.days.push(t);if(S.days.length>400)S.days.shift()}};
+function grade(id,g){
+  const x=it(id);x.reps++;
+  if(g===0){x.b=0;x.laps++;x.due=today()}
+  else if(g===1){x.b=Math.max(1,x.b);x.due=addDays(today(),Math.max(1,Math.floor(INT[x.b]/2)))}
+  else if(g===2){x.b=Math.min(7,x.b+1);x.due=addDays(today(),INT[x.b])}
+  else {x.b=Math.min(7,x.b+2);x.due=addDays(today(),INT[x.b])}
+  x.last=today();studied();save();
+}
+function answer(id,ok){
+  if(id){const st=S.stats[id]||(S.stats[id]={ok:0,ko:0});ok?st.ok++:st.ko++}
+  S.ans.push([today(),ok?1:0]);if(S.ans.length>500)S.ans.splice(0,S.ans.length-500);
+  if(!ok&&id&&BY[id]){const x=it(id);x.b=Math.max(0,x.b-1);x.due=today()}
+  studied();save();
+}
+const streak=()=>{const set=new Set(S.days);let d=today(),nn=0;if(!set.has(d))d=addDays(d,-1);while(set.has(d)){nn++;d=addDays(d,-1)}return nn};
+
+/* ---------- HELPERS ---------- */
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,ch=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[ch]));
+const shuf=arr=>{const r=arr.slice();for(let i=r.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[r[i],r[j]]=[r[j],r[i]]}return r};
+const pickN=(arr,nn)=>shuf(arr).slice(0,nn);
+const vOf=item=>item.v?(item.v.find(v=>v.k===S.tcas)||item.v[0]):null;
+const lines=item=>{const v=vOf(item);const L=v?v.L:item.L;const vk=v?v.k:'0';let sk='';return L.map((l,i)=>{if(l.s)sk=l.s;return Object.assign({id:item.id+'.'+vk+'.'+i,seq:sk},l)})};
+const isRev=l=>l.m&&(l.t==='a'||l.t==='x');
+const dueLabel=id=>{const x=S.items[id];if(!x||!x.due)return 'Nuevo';const dd=dayDiff(x.due,today());return dd<=0?'Hoy':dd===1?'Mañana':'En '+dd+' días'};
+
+/* line visibility in recall mode */
+function keepInRecall(L,i){
+  const l=L[i];if(S.all||l.m)return true;
+  if(l.t==='c'){for(let j=i+1;j<L.length&&L[j].d>l.d;j++)if(L[j].m)return true;return false}
+  if(l.cue){for(let j=i+1;j<L.length&&j<i+4;j++)if(L[j].m)return true;return false}
+  return false;
+}
+function lineHTML(l,o){
+  const cls=['ln',l.t];if(l.m)cls.push('m');
+  let hidden=false;
+  if(o.mode==='rec'){const ri=o.rmap.get(l.id);if(ri!==undefined){if(ri>=o.rev)hidden=true;else cls.push('tap');if(ri===o.rev)cls.push('cur');if(o.miss.has(l.id))cls.push('miss')}}
+  if(hidden)cls.push('hid');
+  let r;
+  if(l.t==='a'){
+    if(hidden&&!o.hints)r='<span class="hide-bar" style="width:'+(30+((l.i.length+l.x.length)*3%55))+'%"></span>';
+    else r='<span class="it">'+esc(l.i)+'</span><span class="dl"></span><span class="ac">'+(hidden?'<span class="hide-bar" style="width:70px"></span>':esc(l.x))+'</span>';
+  }else if(l.t==='x'){
+    r=hidden?'<span class="hide-bar" style="width:'+(45+(l.x.length%40))+'%"></span>':'<span class="tx">'+esc(l.x)+'</span>';
+  }else r='<span>'+esc(l.x)+'</span>';
+  const why=l.w&&!hidden?'<span class="why">'+esc(l.w)+'</span>':'';
+  return '<div class="'+cls.join(' ')+'" style="--d:'+l.d+'" data-id="'+esc(l.id)+'"><div class="r">'+r+'</div>'+why+'</div>';
+}
+function procHTML(item,o){
+  const L=lines(item);
+  const parts=[];
+  L.forEach((l,i)=>{if(o.mode==='rec'&&!keepInRecall(L,i))return;parts.push(lineHTML(l,o))});
+  return parts.join('');
+}
+
+/* ---------- ROUTER ---------- */
+const VIEWS=['inicio','estudiar','recitar','ordenar','huecos','escenarios','callouts','simulacro','ajustes'];
+let cur='';
+function route(){
+  let h=location.hash.slice(1);let item=null;
+  if(h.startsWith('item-')){item=h.slice(5);h='estudiar'}
+  if(!VIEWS.includes(h))h='inicio';
+  if(item&&BY[item])studySel=item;
+  document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id==='v-'+h));
+  document.querySelectorAll('#nav a').forEach(a1=>{if(a1.getAttribute('href')==='#'+h)a1.setAttribute('aria-current','page');else a1.removeAttribute('aria-current')});
+  if(cur!==h){window.scrollTo(0,0)}
+  cur=h;
+  ({inicio:renderHome,estudiar:renderStudy,recitar:renderRec,ordenar:renderOrd,huecos:renderHue,escenarios:renderEsc,callouts:renderCal,simulacro:renderSim,ajustes:renderSet})[h]();
+}
+
+/* ---------- HOME ---------- */
+function renderHome(){
+  const due=ITEMS.filter(i=>isDue(i.id)).length;
+  const dom=ITEMS.filter(i=>(S.items[i.id]?.b||0)>=4).length;
+  const recent=S.ans.filter(x=>dayDiff(today(),x[0])<7);
+  const acc=recent.length?Math.round(100*recent.reduce((s1,x)=>s1+x[1],0)/recent.length)+' %':'—';
+  $('#stats').innerHTML=[[dom+'/10','Memory items dominados'],[due,'Pendientes hoy'],[streak()+(streak()===1?' día':' días'),'Racha de estudio'],[acc,'Aciertos, últimos 7 días']].map(([v,l])=>'<div class="st"><b>'+esc(v)+'</b><span>'+esc(l)+'</span></div>').join('');
+  $('#goToday').textContent=due?'Empezar el repaso de hoy · '+due:'Repasar igualmente';
+  $('#todayNote').textContent=due?'El repaso de hoy pone primero lo que toca, lo nuevo y los items de reacción inmediata.':'Hoy no te toca ningún item. Puedes adelantar con escenarios o un simulacro.';
+  $('#statusList').innerHTML=ITEMS.map(i=>'<a class="sr" href="#item-'+i.id+'"><span class="nm '+i.lv+'">'+esc(i.sh)+''+'</span><span class="bar" title="Dominio"><i style="width:'+Math.round(mast(i.id)*100)+'%"></i></span><span class="dw'+(isDue(i.id)?' due':'')+'">'+dueLabel(i.id)+'</span></a>').join('');
+}
+$('#goToday').addEventListener('click',()=>{const due=ITEMS.filter(i=>isDue(i.id));startRec((due.length?due:ITEMS).slice().sort((x,y)=>(y.p-x.p)||((S.items[x.id]?.b||0)-(S.items[y.id]?.b||0))).map(i=>i.id));location.hash='#recitar'});
+
+/* ---------- STUDY ---------- */
+let studySel='ws',notes=true;
+function renderStudy(){
+  $('#studyList').innerHTML=ITEMS.map(i=>'<button aria-pressed="'+(i.id===studySel)+'" data-id="'+i.id+'"><span class="dot '+i.lv+'"></span>'+esc(i.sh)+'</button>').join('');
+  const i=BY[studySel];const v=vOf(i);
+  const vsel=i.v?'<div class="seg" role="group" aria-label="Variante">'+i.v.map(x=>'<button data-v="'+x.k+'" aria-pressed="'+(x.k===v.k)+'">'+esc(x.n)+'</button>').join('')+'</div>':'';
+  $('#studyPanel').innerHTML=
+   '<div class="ph"><div><div class="row" style="gap:6px;margin-bottom:8px"><span class="tag">'+esc(i.cat)+'</span>'+(i.p?'<span class="tag pr">Reacción inmediata</span>':'')+'</div><h2 class="'+i.lv+'">'+esc(i.t)+'</h2></div>'+vsel+'</div>'+
+   '<div class="facts"><div class="fact"><small>Callout</small><div class="co">'+(i.co?esc(i.co):'—')+'</div><div class="small muted">'+esc(i.cw)+'</div></div><div class="fact"><small>Cuándo se aplica</small>'+esc(i.trg)+'</div><div class="fact"><small>Error típico</small>'+esc(i.err)+'</div></div>'+
+   '<div class="row" style="justify-content:space-between;margin-bottom:10px"><label class="tog"><input type="checkbox" id="notesTg"'+(notes?' checked':'')+'> Mostrar explicaciones</label><div class="row"><button class="btn p" id="stRec">Recitar este</button><button class="btn" id="stHue">Huecos de este</button></div></div>'+
+   '<div class="ecam'+(notes?'':' nonotes')+'" id="stEcam">'+procHTML(i,{mode:'study'})+'</div>'+
+   '<h3 style="margin-top:24px;font-size:20px">Claves</h3><ul class="keys">'+i.keys.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
+}
+$('#studyList').addEventListener('click',e=>{const bt=e.target.closest('button');if(!bt)return;studySel=bt.dataset.id;history.replaceState(null,'','#item-'+studySel);renderStudy();if(innerWidth<860)$('#studyPanel').scrollIntoView({block:'start'})});
+$('#studyPanel').addEventListener('click',e=>{
+  const vb=e.target.closest('[data-v]');if(vb){S.tcas=vb.dataset.v;save();renderStudy();return}
+  if(e.target.id==='stRec'){startRec([studySel]);location.hash='#recitar'}
+  if(e.target.id==='stHue'){hueFilter=studySel;hueNew();location.hash='#huecos'}
+});
+$('#studyPanel').addEventListener('change',e=>{if(e.target.id==='notesTg'){notes=e.target.checked;$('#stEcam').classList.toggle('nonotes',!notes)}});
+
+/* ---------- RECITE ---------- */
+let RS=null; // {q:[ids],i,rev,miss:[]}
+function startRec(ids){RS={q:ids.slice(),i:0,rev:0,miss:[],n:ids.length,g:[]}}
+function recItem(){return RS&&RS.i<RS.q.length?BY[RS.q[RS.i]]:null}
+function recSeq(item){const L=lines(item);return L.filter(isRev)}
+function renderRec(){
+  const el=$('#recArea');
+  if(!RS){
+    el.innerHTML='<div class="pick">'+'<button data-all="due"><b>Repaso de hoy</b><small>'+ITEMS.filter(i=>isDue(i.id)).length+' pendientes</small></button><button data-all="sim"><b>Reacción inmediata</b><small>'+ITEMS.filter(i=>i.p).length+' items</small></button><button data-all="all"><b>Los 10</b><small>Ronda completa</small></button>'+ITEMS.map(i=>'<button data-one="'+i.id+'"><span class="dot '+i.lv+'"></span>'+esc(i.sh)+'<small>'+dueLabel(i.id)+'</small></button>').join('')+'</div>';
+    return;
+  }
+  const item=recItem();
+  if(!item){
+    const ok=RS.g.filter(g=>g>=2).length;
+    el.innerHTML='<div class="done" style="margin-top:20px"><b>Sesión terminada</b><p class="muted">'+RS.g.length+' recitados · '+ok+' bien o fácil · '+RS.g.filter(g=>g===0).length+' para repetir hoy</p><div class="row" style="justify-content:center;margin-top:12px"><button class="btn p" id="recAgain">Elegir otra sesión</button><a class="btn" href="#escenarios">Pasar a escenarios</a></div></div>';
+    return;
+  }
+  const seq=recSeq(item);const total=seq.length+1;
+  const rmap=new Map(seq.map((l,ix)=>[l.id,ix+1]));
+  const miss=new Set(RS.miss);
+  const coShown=RS.rev>=1;
+  const finished=RS.rev>=total;
+  const vh=item.v?'<div class="vh">'+esc(vOf(item).n)+'</div>':'';
+  el.innerHTML='<div class="rbar"><div><span class="muted small">Item '+(RS.i+1)+' de '+RS.q.length+'</span><h2 class="'+item.lv+'" style="font:700 clamp(20px,2.6vw,26px)/1.15 B612,sans-serif;color:'+(item.lv==='w'?'var(--red)':'light-dark(#b06d00,var(--amb))')+'">'+esc(item.t)+'</h2><p class="small muted" style="margin:4px 0 0">'+esc(item.trg)+'</p></div><button class="btn" id="recQuit">Salir</button></div>'+
+   '<div class="prog"><i style="width:'+Math.round(100*Math.min(RS.rev,total)/total)+'%"></i></div>'+
+   '<div class="ecam nonotes'+(finished?'':'')+'">'+vh+
+   '<div class="co-line"><small>Callout</small>'+(coShown?'<span class="cv">'+esc(item.co||'Sin callout propio (se hace en el TA)')+'</span>':'<span class="hide-bar" style="width:180px"></span>')+'</div>'+
+   procHTML(item,{mode:'rec',rmap,rev:RS.rev,miss,hints:S.hints})+'</div>'+
+   (finished?
+     '<p class="small muted" style="margin:14px 0 0">¿Cómo te ha salido? '+(miss.size?miss.size+' línea'+(miss.size>1?'s':'')+' marcada'+(miss.size>1?'s':'')+' como fallo.':'Toca cualquier línea que fallaste antes de puntuar.')+'</p><div class="grades">'+[['Otra vez','Vuelve hoy',0],['Difícil','Con dudas',1],['Bien','Correcto',2],['Fácil','Sin pensar',3]].map(([t,s1,g])=>'<button class="g'+g+'" data-g="'+g+'">'+t+'<small>'+s1+' · '+(g+1)+'</small></button>').join('')+'</div>'
+    :'<div class="ctrl"><button class="btn p" id="recNext">Destapar siguiente <span class="k">Espacio</span></button><button class="btn" id="recAll">Destapar todo</button></div>');
+  const curEl=el.querySelector('.ln.cur');if(curEl&&!finished)curEl.scrollIntoView({block:'nearest'});
+}
+$('#recArea').addEventListener('click',e=>{
+  const t=e.target.closest('button,[data-id]');if(!t)return;
+  if(t.dataset.all){const ids=t.dataset.all==='due'?ITEMS.filter(i=>isDue(i.id)).map(i=>i.id):t.dataset.all==='sim'?ITEMS.filter(i=>i.p).map(i=>i.id):ITEMS.map(i=>i.id);startRec(shuf(ids.length?ids:ITEMS.map(i=>i.id)));renderRec();return}
+  if(t.dataset.one){startRec([t.dataset.one]);renderRec();return}
+  if(t.id==='recQuit'||t.id==='recAgain'){RS=null;renderRec();return}
+  if(t.id==='recNext'){RS.rev++;renderRec();return}
+  if(t.id==='recAll'){RS.rev=recSeq(recItem()).length+1;renderRec();return}
+  if(t.dataset.g!==undefined){recGrade(+t.dataset.g);return}
+  if(t.classList.contains('tap')){const id=t.dataset.id;const ix=RS.miss.indexOf(id);ix<0?RS.miss.push(id):RS.miss.splice(ix,1);renderRec()}
+});
+function recGrade(g){
+  const item=recItem();grade(item.id,g);RS.g.push(g);
+  RS.miss.forEach(id=>S.lines[id]=(S.lines[id]||0)+1);save();
+  if(g===0)RS.q.push(item.id);
+  RS.i++;RS.rev=0;RS.miss=[];renderRec();window.scrollTo({top:0});
+}
+
+/* ---------- SEQUENCES ---------- */
+function allSeqs(){
+  const out=[];
+  ITEMS.forEach(item=>{
+    const groups=new Map();
+    lines(item).forEach(l=>{if(!isRev(l))return;const key=l.seq;if(!groups.has(key))groups.set(key,[]);groups.get(key).push(l)});
+    groups.forEach((ls,key)=>{if(ls.length>=3)out.push({id:item.id+'|'+key,item:item.id,name:item.sh+(key?' · '+key:''),steps:ls.map(l=>l.t==='a'?{i:l.i,x:l.x}:{i:l.x,x:''})})});
+  });
+  return out;
+}
+let OS=null; // {seq, pool:[idx], ans:[idx], done}
+function ordNew(id){const seqs=allSeqs();const s1=seqs.find(x=>x.id===id)||seqs[Math.floor(Math.random()*seqs.length)];OS={sid:s1.id,pool:shuf(s1.steps.map((_,ix)=>ix)),ans:[],done:false}}
+function stepHTML(st){return st.x?esc(st.i)+' · <span class="ac2">'+esc(st.x)+'</span>':esc(st.i)}
+function ordBoard(s1,st,prefix){
+  const solved=st.done;
+  return '<div class="ordbox"><div class="olist"><h4>Pasos disponibles</h4>'+(st.pool.length?st.pool.map(ix=>'<button class="ost" data-'+prefix+'p="'+ix+'">'+stepHTML(s1.steps[ix])+'</button>').join(''):'<span class="small" style="color:#93a3b3;padding:6px">Todo colocado</span>')+'</div>'+
+  '<div class="olist"><h4>Tu orden</h4>'+(st.ans.length?st.ans.map((ix,pos)=>'<button class="ost'+(solved?(ix===pos?' ok':' ko'):'')+'" data-'+prefix+'a="'+pos+'"'+(solved?' disabled':'')+'><i>'+(pos+1)+'</i><span>'+stepHTML(s1.steps[ix])+'</span></button>').join(''):'<span class="small" style="color:#93a3b3;padding:6px">Toca los pasos en orden</span>')+'</div></div>';
+}
+function seqById(id){return allSeqs().find(x=>x.id===id)}
+function renderOrd(){
+  const seqs=allSeqs();
+  $('#seqSel').innerHTML=seqs.map(s1=>'<option value="'+esc(s1.id)+'">'+esc(s1.name)+' ('+s1.steps.length+')</option>').join('');
+  if(!OS||!seqById(OS.sid))ordNew();
+  $('#seqSel').value=OS.sid;
+  const s1=seqById(OS.sid);
+  const full=!OS.pool.length;
+  let fb='';
+  if(OS.done){const good=OS.ans.every((ix,pos)=>ix===pos);fb='<div class="fb '+(good?'ok':'ko')+'"><b>'+(good?'Orden correcto':'Hay pasos fuera de sitio')+'</b>'+(good?'':'Orden correcto:<ol style="margin:6px 0 0;padding-left:22px">'+s1.steps.map(st=>'<li>'+stepHTML(st)+'</li>').join('')+'</ol>')+'</div>'}
+  $('#ordArea').innerHTML=ordBoard(s1,OS,'o')+fb+'<div class="ctrl">'+(OS.done?'<button class="btn p" id="ordNext">Siguiente secuencia</button><button class="btn" id="ordRetry">Repetir esta</button>':'<button class="btn p" id="ordCheck"'+(full?'':' disabled')+'>Comprobar</button><button class="btn" id="ordReset">Empezar de nuevo</button>')+'</div>';
+}
+$('#seqSel').addEventListener('change',e=>{ordNew(e.target.value);renderOrd()});
+$('#seqRnd').addEventListener('click',()=>{ordNew();renderOrd()});
+$('#ordArea').addEventListener('click',e=>{
+  const t=e.target.closest('button');if(!t)return;
+  if(t.dataset.op!==undefined){const ix=+t.dataset.op;OS.pool=OS.pool.filter(x=>x!==ix);OS.ans.push(ix);renderOrd();return}
+  if(t.dataset.oa!==undefined){const pos=+t.dataset.oa;const ix=OS.ans[pos];OS.ans.splice(pos,1);OS.pool.push(ix);renderOrd();return}
+  if(t.id==='ordCheck'){OS.done=true;const s1=seqById(OS.sid);answer(s1.item,OS.ans.every((ix,pos)=>ix===pos));renderOrd();return}
+  if(t.id==='ordReset'||t.id==='ordRetry'){ordNew(OS.sid);renderOrd();return}
+  if(t.id==='ordNext'){const seqs=allSeqs();const ix=seqs.findIndex(x=>x.id===OS.sid);ordNew(seqs[(ix+1)%seqs.length].id);renderOrd()}
+});
+
+/* ---------- QUESTION BANK ---------- */
+function ctxFor(item,L,i){
+  const l=L[i];const out=[];
+  for(let j=i-1;j>=0&&out.length<2;j--){const p=L[j];if(p.t==='c'&&p.d<l.d&&!out.some(o=>o.d<=p.d))out.unshift(p)}
+  return out.map(p=>p.x);
+}
+function hueQs(filter){
+  const qs=[];
+  const pool=[...new Set(ITEMS.flatMap(i=>lines(i).filter(l=>l.t==='a'&&l.m).map(l=>l.x)))];
+  ITEMS.forEach(item=>{
+    if(filter&&filter!=='all'&&filter!=='sim'&&filter!==item.id)return;
+    if(filter==='sim'&&!item.p)return;
+    const L=lines(item);
+    L.forEach((l,i)=>{
+      if(!(l.t==='a'&&l.m))return;
+      const same=[...new Set(L.filter(z=>z.t==='a'&&z.x!==l.x).map(z=>z.x))];
+      const dis=pickN(same,2).concat(pickN(pool.filter(z=>z!==l.x&&!same.includes(z)),4));
+      const opts=shuf([l.x,...pickN([...new Set(dis)].slice(0,4),3)]);
+      qs.push({ty:'hue',item:item.id,lid:l.id,ctx:ctxFor(item,L,i),label:l.i,ans:l.x,opts,why:l.w||''});
+    });
+  });
+  return qs;
+}
+function escQs(){return SCEN.map(s1=>{const others=pickN(ITEMS.filter(i=>i.id!==s1.a).map(i=>i.id),3);return{ty:'esc',item:s1.a,p:s1.s,ans:s1.a,opts:shuf([s1.a,...others]),why:s1.e}})}
+function calQs(group){
+  return CALLS.filter(x=>!group||x.g===group).map(x=>{
+    const same=CALLS.filter(z=>z.a!==x.a&&z.g===x.g).map(z=>z.a);const other=CALLS.filter(z=>z.a!==x.a&&z.g!==x.g).map(z=>z.a);
+    const dis=pickN(same,3);while(dis.length<3)dis.push(pickN(other.filter(z=>!dis.includes(z)),1)[0]);
+    return{ty:'cal',item:x.i||null,p:x.q,g:x.g,ans:x.a,opts:shuf([x.a,...dis]),why:''};
+  });
+}
+function weighted(qs,nn){
+  const w=q1=>1+(q1.item&&isDue(q1.item)?2:0)+(q1.item?(1-mast(q1.item))*2:0)+(q1.lid&&S.lines[q1.lid]?2:0);
+  const res=[];const pool=qs.slice();
+  while(res.length<nn&&pool.length){const tot=pool.reduce((s1,x)=>s1+w(x),0);let r=Math.random()*tot;let ix=0;for(;ix<pool.length;ix++){r-=w(pool[ix]);if(r<=0)break}res.push(pool.splice(Math.min(ix,pool.length-1),1)[0])}
+  return res;
+}
+
+/* ---------- QUIZ RUNNER ---------- */
+const QZ={}; // key -> {qs,i,sel,score,errs}
+const TYN={hue:'Huecos',esc:'Escenario',cal:'Callout',ord:'Secuencia'};
+function qHTML(key){
+  const Z=QZ[key];const q1=Z.qs[Z.i];
+  let head='<div class="qhead"><span class="muted small">Pregunta '+(Z.i+1)+' de '+Z.qs.length+' · '+Z.score+' aciertos</span><button class="btn" data-qx="quit">Terminar</button></div>';
+  let body='';
+  if(q1.ty==='ord'){
+    const s1=seqById(q1.sid);
+    const done=Z.sel!==null;
+    body='<p class="qp">Ordena: '+esc(s1.name)+'</p>'+ordBoard(s1,{pool:q1.pool,ans:q1.ans,done},'q');
+    if(done){const good=Z.sel;body+='<div class="fb '+(good?'ok':'ko')+'"><b>'+(good?'Orden correcto':'Hay pasos fuera de sitio')+'</b>'+(good?'':'<ol style="margin:6px 0 0;padding-left:22px">'+s1.steps.map(st=>'<li>'+stepHTML(st)+'</li>').join('')+'</ol>')+'</div>'}
+    body+='<div class="ctrl">'+(done?'<button class="btn p" data-qx="next">Siguiente <span class="k">Enter</span></button>':'<button class="btn p" data-qx="ocheck"'+(q1.pool.length?' disabled':'')+'>Comprobar</button>')+'</div>';
+    return head+'<div class="qcard"><div class="qtype">'+TYN[q1.ty]+'</div>'+body+'</div>';
+  }
+  const lab=o=>q1.ty==='esc'?esc(BY[o].sh):esc(o);
+  if(q1.ty==='hue'){
+    const item=BY[q1.item];
+    body='<p class="qp">¿Qué acción va en esta línea?</p><div class="qctx"><div style="color:'+(item.lv==='w'?'#ff6b6f':'#ffb63c')+';font-weight:700;margin-bottom:4px">'+esc(item.t)+'</div>'+q1.ctx.map((x,ix)=>'<div class="c2" style="padding-left:'+(ix*14)+'px">● '+esc(x)+'</div>').join('')+'<div style="padding-left:'+(q1.ctx.length*14)+'px">'+esc(q1.label)+' <span style="color:#4a5968">··········</span> <span class="ac">?</span></div></div>';
+  }else if(q1.ty==='esc'){body='<p class="qp">'+esc(q1.p)+'</p><p class="small muted" style="margin:-8px 0 14px">¿Qué memory item aplicas?</p>'}
+  else body='<p class="small muted" style="margin:0">'+esc(q1.g)+'</p><p class="qp">'+esc(q1.p)+'</p>';
+  const answered=Z.sel!==null;
+  body+='<div class="opts">'+q1.opts.map((o,ix)=>{let cl='opt'+(q1.ty!=='esc'?' mono':'');if(answered){if(o===q1.ans)cl+=' ok';else if(o===Z.sel)cl+=' ko'}return '<button class="'+cl+'" data-qo="'+ix+'"'+(answered?' disabled':'')+'><i>'+(ix+1)+'</i>'+lab(o)+'</button>'}).join('')+'</div>';
+  if(answered){
+    const ok=Z.sel===q1.ans;
+    const extra=q1.ty==='esc'?'<div style="margin-top:6px"><a href="#item-'+q1.ans+'">Ver '+esc(BY[q1.ans].sh)+'</a></div>':'';
+    body+='<div class="fb '+(ok?'ok':'ko')+'"><b>'+(ok?'Correcto':'La respuesta es '+lab(q1.ans))+'</b>'+(q1.why?esc(q1.why):'')+extra+'</div><div class="ctrl"><button class="btn p" data-qx="next">'+(Z.i+1<Z.qs.length?'Siguiente':'Ver resultado')+' <span class="k">Enter</span></button></div>';
+  }
+  return head+'<div class="qcard"><div class="qtype">'+TYN[q1.ty]+'</div>'+body+'</div>';
+}
+function resHTML(key){
+  const Z=QZ[key];const pct=Math.round(100*Z.score/Z.qs.length);
+  const by={};Z.errs.forEach(e=>{if(e.item)by[e.item]=(by[e.item]||0)+1});
+  const weak=Object.entries(by).sort((x,y)=>y[1]-x[1]);
+  return '<div class="res"><div class="score"><b>'+pct+'%</b><span>'+Z.score+' de '+Z.qs.length+' correctas</span></div><div>'+
+   (weak.length?'<h3 style="font-size:19px;margin-bottom:6px">Dónde fallas</h3><div class="row" style="margin-bottom:14px">'+weak.map(([id,nn])=>'<a class="tag" href="#item-'+id+'">'+esc(BY[id].sh)+' · '+nn+'</a>').join('')+'</div>':'<p class="muted">Sin errores. Buen trabajo.</p>')+
+   (Z.errs.length?'<h3 style="font-size:19px">Repaso de errores</h3>'+Z.errs.map(e=>'<div class="err"><p>'+esc(e.p)+'</p><p class="yours">Tu respuesta: '+esc(e.y)+'</p><p class="ans">Correcta: '+esc(e.c)+'</p></div>').join(''):'')+
+   '<div class="ctrl"><button class="btn p" data-qx="again">Otra ronda</button><a class="btn" href="#recitar">Recitar lo fallado</a></div></div></div>';
+}
+function qRender(key){const Z=QZ[key];const el=$(Z.el);if(!Z.qs.length&&!Z.i){el.innerHTML='<div class="qcard"><p class="muted" style="margin:0">No hay preguntas para esta selección con la configuración de tu avión.</p></div>';return}el.innerHTML=Z.i>=Z.qs.length?resHTML(key):qHTML(key)}
+function qStart(key,qs,el,gen){QZ[key]={qs,i:0,sel:null,score:0,errs:[],el,gen};qRender(key)}
+function qPick(key,ix){
+  const Z=QZ[key];const q1=Z.qs[Z.i];if(Z.sel!==null)return;
+  const o=q1.opts[ix];if(o===undefined)return;Z.sel=o;const ok=o===q1.ans;
+  if(ok)Z.score++;else Z.errs.push({item:q1.item,p:q1.ty==='hue'?BY[q1.item].sh+' · '+q1.label:q1.p,y:q1.ty==='esc'?BY[o].sh:o,c:q1.ty==='esc'?BY[q1.ans].sh:q1.ans});
+  if(q1.lid&&!ok)S.lines[q1.lid]=(S.lines[q1.lid]||0)+1;
+  answer(q1.item,ok);qRender(key);
+}
+function qNext(key){const Z=QZ[key];if(Z.sel===null)return;Z.i++;Z.sel=null;qRender(key);$(Z.el).scrollIntoView({block:'start',behavior:'smooth'})}
+function bindQuiz(sel,key){
+  $(sel).addEventListener('click',e=>{
+    const t=e.target.closest('button');if(!t)return;const Z=QZ[key];if(!Z)return;
+    if(t.dataset.qo!==undefined){qPick(key,+t.dataset.qo);return}
+    const q1=Z.qs[Z.i];
+    if(t.dataset.qp!==undefined&&q1&&q1.ty==='ord'&&Z.sel===null){const ix=+t.dataset.qp;q1.pool=q1.pool.filter(x=>x!==ix);q1.ans.push(ix);qRender(key);return}
+    if(t.dataset.qa!==undefined&&q1&&q1.ty==='ord'&&Z.sel===null){const pos=+t.dataset.qa;q1.pool.push(q1.ans[pos]);q1.ans.splice(pos,1);qRender(key);return}
+    const x=t.dataset.qx;
+    if(x==='ocheck'){const ok=q1.ans.every((ix,pos)=>ix===pos);Z.sel=ok;if(ok)Z.score++;else{const s1=seqById(q1.sid);Z.errs.push({item:q1.item,p:'Ordenar · '+s1.name,y:q1.ans.map(ix=>s1.steps[ix].i).join(' → '),c:s1.steps.map(st=>st.i).join(' → ')})}answer(q1.item,ok);qRender(key);return}
+    if(x==='next'){qNext(key);return}
+    if(x==='quit'){Z.qs=Z.qs.slice(0,Z.i+(Z.sel!==null?1:0));Z.i=Z.qs.length;if(!Z.qs.length){delete QZ[key];key==='hue'?renderHue():key==='esc'?renderEsc():key==='cal'?renderCal():renderSim();return}qRender(key);return}
+    if(x==='again'){Z.gen();return}
+  });
+}
+const ordQ=()=>{const s1=pickN(allSeqs(),1)[0];return{ty:'ord',item:s1.item,sid:s1.id,pool:shuf(s1.steps.map((_,ix)=>ix)),ans:[]}};
+
+/* ---------- HUECOS ---------- */
+let hueFilter='all';
+function hueNew(){qStart('hue',weighted(hueQs(hueFilter),10),'#hueArea',hueNew)}
+function renderHue(){
+  const opts=[['all','Todos'],['sim','Reacción inmediata'],...ITEMS.filter(i=>i.v?vOf(i).L.some(l=>l.t==='a'&&l.m):true).map(i=>[i.id,i.sh])];
+  $('#hueFilter').innerHTML=opts.map(([v,l])=>'<button data-f="'+v+'" aria-pressed="'+(hueFilter===v)+'">'+esc(l)+'</button>').join('');
+  if(!QZ.hue)hueNew();else qRender('hue');
+}
+$('#hueFilter').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;hueFilter=t.dataset.f;renderHue();hueNew()});
+bindQuiz('#hueArea','hue');
+
+/* ---------- ESCENARIOS ---------- */
+function escNew(){qStart('esc',weighted(escQs(),10),'#escArea',escNew)}
+function renderEsc(){if(!QZ.esc)escNew();else qRender('esc')}
+bindQuiz('#escArea','esc');
+
+/* ---------- CALLOUTS ---------- */
+function calNew(){qStart('cal',weighted(calQs(),10),'#calArea',calNew)}
+function renderCal(){
+  if(!QZ.cal)calNew();else qRender('cal');
+  const groups=[...new Set(CALLS.map(x=>x.g))];
+  $('#calRef').innerHTML='<div class="sec"><h2>Referencia</h2>'+groups.map(g=>'<div class="grp"><h3>'+esc(g)+'</h3><table class="stack"><thead><tr><th>Situación</th><th>Callout</th></tr></thead><tbody>'+CALLS.filter(x=>x.g===g).map(x=>'<tr><td>'+esc(x.q)+'</td><td class="cv">'+esc(x.a)+'</td></tr>').join('')+'</tbody></table></div>').join('')+'</div>';
+}
+bindQuiz('#calArea','cal');
+
+/* ---------- SIMULACRO ---------- */
+function simNew(){
+  const qs=[...weighted(escQs(),5),...weighted(hueQs('all'),5),...weighted(calQs(),3),ordQ(),ordQ()];
+  qStart('sim',shuf(qs),'#simArea',simNew);
+}
+function renderSim(){
+  if(!QZ.sim){$('#simArea').innerHTML='<div class="qcard"><p class="qp">15 preguntas · unos 8 minutos</p><p class="muted">5 escenarios, 5 huecos, 3 callouts y 2 secuencias, mezclados. Las preguntas pesan más en lo que te toca repasar y en lo que has fallado antes.</p><div class="ctrl"><button class="btn p" id="simGo">Empezar el simulacro</button></div></div>';return}
+  qRender('sim');
+}
+$('#simArea').addEventListener('click',e=>{if(e.target.id==='simGo')simNew()});
+bindQuiz('#simArea','sim');
+
+/* ---------- AJUSTES ---------- */
+function renderSet(){
+  document.querySelectorAll('#setTcas button').forEach(bt=>bt.setAttribute('aria-pressed',bt.dataset.v===S.tcas));
+  $('#setHints').checked=!!S.hints;$('#setAll').checked=!!S.all;
+}
+$('#setTcas').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;S.tcas=t.dataset.v;save();renderSet();OS=null;delete QZ.hue;delete QZ.sim});
+$('#setHints').addEventListener('change',e=>{S.hints=e.target.checked;save()});
+$('#setAll').addEventListener('change',e=>{S.all=e.target.checked;save()});
+const msg=t=>{$('#setMsg').textContent=t;clearTimeout(msg.tm);msg.tm=setTimeout(()=>$('#setMsg').textContent='',4000)};
+$('#expBtn').addEventListener('click',async()=>{const txt=JSON.stringify(S);try{await navigator.clipboard.writeText(txt);msg('Progreso copiado. Pégalo en el otro dispositivo.')}catch(e){$('#impTxt').value=txt;$('#impTxt').select();msg('No se pudo copiar solo: está en el cuadro de abajo, cópialo a mano.')}});
+$('#impBtn').addEventListener('click',()=>{try{const d=JSON.parse($('#impTxt').value);if(!d||typeof d!=='object'||!d.items)throw 0;S=Object.assign(fresh(),d);save();$('#impTxt').value='';msg('Progreso cargado.');renderSet()}catch(e){msg('Ese texto no es un progreso válido.')}});
+let rstArm=false;
+$('#rstBtn').addEventListener('click',()=>{if(!rstArm){rstArm=true;$('#rstBtn').textContent='Pulsa otra vez para borrar';setTimeout(()=>{rstArm=false;$('#rstBtn').textContent='Borrar todo el progreso'},4000);return}const keep={tcas:S.tcas,hints:S.hints,all:S.all};S=Object.assign(fresh(),keep);save();rstArm=false;$('#rstBtn').textContent='Borrar todo el progreso';msg('Progreso borrado.')});
+
+/* ---------- KEYBOARD ---------- */
+addEventListener('keydown',e=>{
+  if(e.target.closest('input,textarea,select')||e.metaKey||e.ctrlKey||e.altKey)return;
+  if(cur==='recitar'&&RS&&recItem()){
+    const total=recSeq(recItem()).length+1;
+    if(e.key===' '||e.key==='Enter'){if(RS.rev<total){e.preventDefault();RS.rev++;renderRec()}return}
+    if(RS.rev>=total&&/^[1-4]$/.test(e.key)){recGrade(+e.key-1);return}
+  }
+  const key={huecos:'hue',escenarios:'esc',callouts:'cal',simulacro:'sim'}[cur];
+  if(key&&QZ[key]&&QZ[key].i<QZ[key].qs.length){
+    const Z=QZ[key];
+    if(/^[1-4]$/.test(e.key)&&Z.sel===null&&Z.qs[Z.i].ty!=='ord'){qPick(key,+e.key-1);return}
+    if(e.key==='Enter'&&Z.sel!==null){e.preventDefault();qNext(key)}
+  }
+});
+
+/* ---------- BOOT ---------- */
+function start(d){
+  if(d&&d.RS)RS=d.RS;
+  if(d&&d.OS)OS=d.OS;
+  if(d&&d.QZ)Object.assign(QZ,Object.fromEntries(Object.entries(d.QZ).map(([kk,z])=>[kk,Object.assign(z,{gen:{hue:hueNew,esc:escNew,cal:calNew,sim:simNew}[kk]})])));
+  if(d&&d.studySel&&BY[d.studySel])studySel=d.studySel;
+  addEventListener('hashchange',route);route();
+}
+const H=window.claude?.hot;
+H?.snapshot?.(()=>({RS,OS,studySel,QZ:Object.fromEntries(Object.entries(QZ).map(([kk,z])=>[kk,{qs:z.qs,i:z.i,sel:z.sel,score:z.score,errs:z.errs,el:z.el}]))}));
+if(H?.ready)H.ready(start);else start(H?.data??{});
+}
+</script>
+</body>
+</html>
