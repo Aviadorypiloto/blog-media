@@ -735,6 +735,9 @@ function procHTML(item,o){
   return parts.join('');
 }
 
+/* ---------- ANALYTICS (solo si el blog tiene GA activo y el lector aceptó cookies) ---------- */
+function track(n,p){try{const g=(window.parent&&window.parent!==window&&window.parent.gtag)||window.gtag;if(typeof g==='function')g('event',n,Object.assign({app:'memory_items_a320'},p||{}))}catch(e){}}
+let trkView='';
 /* ---------- ROUTER ---------- */
 const VIEWS=['inicio','estudiar','recitar','ordenar','huecos','escenarios','callouts','simulacro','ajustes'];
 let cur='';
@@ -747,6 +750,7 @@ function route(){
   document.querySelectorAll('#nav a').forEach(a1=>{if(a1.getAttribute('href')==='#'+h)a1.setAttribute('aria-current','page');else a1.removeAttribute('aria-current')});
   if(cur!==h){window.scrollTo(0,0)}
   cur=h;
+  const tv=h+(h==='estudiar'&&studySel?':'+studySel:'');if(tv!==trkView){trkView=tv;track('mi_vista',{vista:h,item:h==='estudiar'?(studySel||''):''})}
   ({inicio:renderHome,estudiar:renderStudy,recitar:renderRec,ordenar:renderOrd,huecos:renderHue,escenarios:renderEsc,callouts:renderCal,simulacro:renderSim,ajustes:renderSet})[h]();
 }
 
@@ -776,7 +780,7 @@ function renderStudy(){
    '<div class="ecam'+(notes?'':' nonotes')+'" id="stEcam">'+procHTML(i,{mode:'study'})+'</div>'+
    '<h3 style="margin-top:24px;font-size:20px">Claves</h3><ul class="keys">'+i.keys.map(x=>'<li>'+esc(x)+'</li>').join('')+'</ul>';
 }
-$('#studyList').addEventListener('click',e=>{const bt=e.target.closest('button');if(!bt)return;studySel=bt.dataset.id;history.replaceState(null,'','#item-'+studySel);renderStudy();if(innerWidth<860)$('#studyPanel').scrollIntoView({block:'start'})});
+$('#studyList').addEventListener('click',e=>{const bt=e.target.closest('button');if(!bt)return;studySel=bt.dataset.id;history.replaceState(null,'','#item-'+studySel);trkView='estudiar:'+studySel;track('mi_vista',{vista:'estudiar',item:studySel});renderStudy();if(innerWidth<860)$('#studyPanel').scrollIntoView({block:'start'})});
 $('#studyPanel').addEventListener('click',e=>{
   const vb=e.target.closest('[data-v]');if(vb){S.tcas=vb.dataset.v;save();renderStudy();return}
   if(e.target.id==='stRec'){startRec([studySel]);location.hash='#recitar'}
@@ -828,7 +832,7 @@ $('#recArea').addEventListener('click',e=>{
   if(t.classList.contains('tap')){const id=t.dataset.id;const ix=RS.miss.indexOf(id);ix<0?RS.miss.push(id):RS.miss.splice(ix,1);renderRec()}
 });
 function recGrade(g){
-  const item=recItem();grade(item.id,g);RS.g.push(g);
+  const item=recItem();grade(item.id,g);track('mi_recitar',{item:item.id,nota:['otra_vez','dificil','bien','facil'][g]});RS.g.push(g);
   RS.miss.forEach(id=>S.lines[id]=(S.lines[id]||0)+1);save();
   if(g===0)RS.q.push(item.id);
   RS.i++;RS.rev=0;RS.miss=[];renderRec();window.scrollTo({top:0});
@@ -944,7 +948,7 @@ function qHTML(key){
   return head+'<div class="qcard"><div class="qtype">'+TYN[q1.ty]+'</div>'+body+'</div>';
 }
 function resHTML(key){
-  const Z=QZ[key];const pct=Math.round(100*Z.score/Z.qs.length);
+  const Z=QZ[key];const pct=Math.round(100*Z.score/Z.qs.length);if(!Z.trk){Z.trk=1;track('mi_ejercicio_fin',{modo:key,preguntas:Z.qs.length,acierto:pct})}
   const by={};Z.errs.forEach(e=>{if(e.item)by[e.item]=(by[e.item]||0)+1});
   const weak=Object.entries(by).sort((x,y)=>y[1]-x[1]);
   return '<div class="res"><div class="score"><b>'+pct+'%</b><span>'+Z.score+' de '+Z.qs.length+' correctas</span></div><div>'+
@@ -1058,5 +1062,6 @@ H?.snapshot?.(()=>({RS,OS,studySel,QZ:Object.fromEntries(Object.entries(QZ).map(
 if(H?.ready)H.ready(start);else start(H?.data??{});
 }
 </script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href');var k=/ko-fi/.test(h)?'cafe':/newsletter/.test(h)?'newsletter':/formulario-de-contacto/.test(h)?'contacto':/aviadorypiloto\.com/.test(h)?'blog':'';if(k)track('mi_clic',{destino:k})},true);</script>
 </body>
 </html>
